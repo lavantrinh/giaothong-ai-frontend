@@ -20,6 +20,7 @@ import { useI18n, type Locale } from "@/lib/i18n"
 import type { TrainStatus } from "@/lib/transit"
 import { statusLabels } from "@/lib/transportStatus.mjs"
 import { getReliabilityCopy } from "@/lib/reliabilityI18n"
+import { showSimulationActions } from "@/lib/features"
 
 interface TrainStatusBoardProps {
   statuses: TrainStatus[]
@@ -333,9 +334,9 @@ export function TrainStatusBoard({ statuses, error, isLoading }: TrainStatusBoar
                                         <Route className="size-3" aria-hidden="true" /> {boardLabels.alternatives}
                                       </a>
                                     )}
-                                    <a href={disruptionRouteHref(item, true)} className="inline-flex items-center gap-1 text-muted-foreground hover:text-foreground hover:underline">
+                                    {showSimulationActions && <a href={disruptionRouteHref(item, true)} className="inline-flex items-center gap-1 text-muted-foreground hover:text-foreground hover:underline">
                                       <CircleAlert className="size-3" aria-hidden="true" /> {boardLabels.whatIf}
-                                    </a>
+                                    </a>}
                                   </div>
                                 )}
                               </div>

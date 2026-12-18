@@ -115,12 +115,33 @@ test("Route B selection is used by chat and unrelated requests disclose no saved
   await page.locator("select[aria-label]").first().selectOption("en")
   await page.getByRole("textbox", { name: "Enter a transit query" }).fill("From UI fixture origin to UI fixture destination")
   await page.getByRole("button", { name: "Send message", exact: true }).click()
+  await expect(page.getByRole("button", { name: "What-if simulation" })).toHaveCount(0)
   await page.locator('button[aria-pressed]').filter({ hasText: "30 min" }).first().click()
   await page.getByRole("textbox", { name: "Enter a transit query" }).fill("What if I miss this train?")
   await page.getByRole("button", { name: "Send message", exact: true }).click()
   await expect.poll(() => requests.length).toBe(2)
   expect((requests[1].conversationContext as { selectedRouteId: string }).selectedRouteId).toBe("route-b")
   expect(requests[1].savedPlaces).toEqual([])
+})
+
+test("train status keeps alternative routes but hides the what-if action", async ({ page }) => {
+  await page.route("**/api/train-information", async (route) => {
+    await route.fulfill({ json: [{
+      "odpt:railway": "odpt.Railway:Fixture.Line",
+      "odpt:trainInformationStatus": "delayed",
+      "dc:date": new Date().toISOString(),
+    }] })
+  })
+  await page.route("**/api/train-status-metadata", async (route) => {
+    await route.fulfill({ json: {} })
+  })
+  await page.route("**/api/train-status-translations", async (route) => {
+    await route.fulfill({ json: { statuses: route.request().postDataJSON().statuses } })
+  })
+  await page.goto("/train-status")
+  await page.locator("select[aria-label]").first().selectOption("en")
+  await expect(page.getByRole("link", { name: "Find alternative routes" })).toBeVisible()
+  await expect(page.getByRole("link", { name: "What if this line is suspended" })).toHaveCount(0)
 })
 
 test("route answer summarizes one option and the selectable list distinguishes scheduled departures", async ({ page }) => {

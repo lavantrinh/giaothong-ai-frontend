@@ -10,6 +10,7 @@ import { emptyAccessibilityInformation, type Route, type RouteMode, type RouteSe
 import { getRouteViewModel } from "@/lib/routePresentation.mjs"
 import { formatEvidenceDateTime, getAssistantCopy } from "@/lib/assistantEvidence.mjs"
 import { fareLines, fareLookupNotice } from "@/lib/farePresentation.mjs"
+import { showSimulationActions } from "@/lib/features"
 import { AccessibleRouteBadge } from "./AccessibleRouteBadge"
 import { AccessibilityRouteDetail } from "./AccessibilityRouteDetail"
 import { AccessibilityWarning } from "./AccessibilityWarning"
@@ -245,7 +246,7 @@ export function RouteResultsPanel({
                 {selectedRoute?.segments.some((segment) => segment.timeBasis !== "realtime") ? ` · ${evidenceCopy.static}` : ""}
               </div>
             </section>
-            {selectedRoute && response && <SimulationPlanner baseRoute={selectedRoute} response={response} />}
+            {showSimulationActions && selectedRoute && response && <SimulationPlanner baseRoute={selectedRoute} response={response} />}
           </>
           ) : (
           <>
@@ -378,7 +379,7 @@ export function RouteResultsPanel({
               </ol>
             </section>
           )}
-          {selectedRoute && response && <SimulationPlanner baseRoute={selectedRoute} response={response} />}
+          {showSimulationActions && selectedRoute && response && <SimulationPlanner baseRoute={selectedRoute} response={response} />}
           {response.unavailableModes && response.unavailableModes.length > 0 && (
             <p className="text-[11px] leading-5 text-muted-foreground">
               {copy.unsupported} {response.unavailableModes.map((mode) => copy.modes[mode as RouteMode] || mode).join(", ")}.

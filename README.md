@@ -31,6 +31,10 @@ preferences in the browser. The same validated preferences are reused by chat
 route searches and the route planner on the map; no account or server-side
 personal profile is created.
 
+Simulation controls are temporarily hidden from route results and the train
+status board. The backend simulation API and simulation requests made directly
+through chat remain available.
+
 Japanese voice questions are available from the chat's 日本語で音声質問 control.
 The user can review or edit the recognized text before sending it; voice
 questions use the existing chat API with the Japanese locale. Speech recognition
