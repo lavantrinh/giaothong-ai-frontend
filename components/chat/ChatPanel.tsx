@@ -1,6 +1,6 @@
 "use client"
 
-import { useEffect, useState } from "react"
+import { useEffect, useRef, useState } from "react"
 import { MapPin, TrainFront } from "lucide-react"
 import { Badge } from "@/components/ui/badge"
 import { TabsContent } from "@/components/ui/tabs"
@@ -32,6 +32,7 @@ export function ChatPanel() {
   } = useMobilityPreferences()
   const { places } = useSavedPlaces()
   const [messages, setMessages] = useState<Message[]>([])
+  const nextMessageId = useRef(0)
   const [input, setInput] = useState("")
   const [isReplying, setIsReplying] = useState(false)
   const [conversationContext, setConversationContext] = useState<MobilityConversationContext | null>(null)
@@ -73,10 +74,11 @@ export function ChatPanel() {
       content: previousContent.slice(0, 2000),
     }))
     const routeContext = selectContextRoute(conversationContext)
+    const userMessageId = String(nextMessageId.current++)
 
     setMessages((current) => [
       ...current,
-      { id: crypto.randomUUID(), role: "user", content, time, status: "complete", voiceJapanese },
+      { id: userMessageId, role: "user", content, time, status: "complete", voiceJapanese },
     ])
     if (!textToSend) setInput("")
     setIsReplying(true)
@@ -117,10 +119,11 @@ export function ChatPanel() {
       if (recommended && routeResponse) selectRoute(recommended, routeResponse)
       if (data.simulation?.kind === "simulation") setSimulationContext({ kind: "simulation", timestamp: data.simulation.scenario.timestamp })
 
+      const assistantMessageId = String(nextMessageId.current++)
       setMessages((current) => [
         ...current,
         {
-          id: crypto.randomUUID(),
+          id: assistantMessageId,
           role: "assistant",
           status: "complete",
           voiceJapanese,
@@ -140,10 +143,11 @@ export function ChatPanel() {
       return { content: reply, evidence: data.replyMode === "ai" ? undefined : evidence }
     } catch (error) {
       const errorKind = error instanceof Error && error.name === "TimeoutError" ? "timeout" : "source"
+      const errorMessageId = String(nextMessageId.current++)
       setMessages((current) => [
         ...current,
         {
-          id: crypto.randomUUID(),
+          id: errorMessageId,
           role: "assistant",
           status: "error",
           voiceJapanese,

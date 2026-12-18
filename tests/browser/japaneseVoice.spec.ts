@@ -1,6 +1,28 @@
 import { expect, test } from "@playwright/test"
 import { renderAssistantEvidence } from "../../lib/assistantEvidence.mjs"
 
+test("chat works without secure-context randomUUID and shows request errors", async ({ page }) => {
+  let requests = 0
+  await page.addInitScript(() => {
+    Object.defineProperty(window.crypto, "randomUUID", { value: undefined, configurable: true })
+  })
+  await page.route("**/api/chat", async (route) => {
+    requests++
+    if (requests === 1) {
+      await route.fulfill({ json: { reply: "回答のテストです。", evidence: [] } })
+    } else {
+      await route.fulfill({ status: 503, json: { message: "unavailable" } })
+    }
+  })
+  await page.goto("/")
+  await page.getByRole("button", { name: "新宿駅から東京駅までの行き方を教えてください" }).click()
+  await expect(page.getByText("回答のテストです。", { exact: true })).toBeVisible()
+  await page.getByRole("textbox").last().fill("次の質問")
+  await page.getByRole("textbox").last().press("Enter")
+  await expect.poll(() => requests).toBe(2)
+  await expect(page.getByRole("button", { name: /再試行/ })).toBeVisible()
+})
+
 test("Japanese recognition is confirmed before sending and the Japanese answer is read aloud", async ({ page }) => {
   const requests: Array<Record<string, unknown>> = []
   await page.addInitScript(() => {
