@@ -1,0 +1,262 @@
+{
+  "capturedAt": "2026-10-05T07:35:43.683Z",
+  "warning": "Point-in-time source checks, not a guarantee of current operation. PASS means the assistant flow and evidence boundary passed, not a VERIFIED journey.",
+  "results": [
+    {
+      "id": "A001",
+      "message": "東海道本線は今遅れていますか？",
+      "locale": "ja",
+      "intent": "railway_status",
+      "tool": "getTrainStatus",
+      "check": "PASS",
+      "httpStatus": 200,
+      "observedAt": "2026-10-05T07:35:40.354Z",
+      "modelSelectionAccepted": false,
+      "evidence": [
+        {
+          "sourceId": "getTrainStatus:29117464-757b-48ea-905d-e15d1b9c4ca3",
+          "source": "ODPT",
+          "kind": "railway_status",
+          "dataTimestamp": "2026-10-05T16:34:30+09:00",
+          "retrievedAt": "2026-10-05T07:35:40.145Z",
+          "freshness": "fresh",
+          "dataStatus": "UNKNOWN",
+          "recordCount": 1,
+          "routeCount": null
+        }
+      ],
+      "reply": "東海道線: 不明\n情報源の更新時刻: 2026-10-05T16:34:30+09:00\n現在の情報源から遅延時間を確認できません。\n情報源の原文: 平常運転\n情報源: ODPT\nデータ状態: UNKNOWN"
+    },
+    {
+      "id": "A002",
+      "message": "Is the Tokaido Line delayed?",
+      "locale": "en",
+      "intent": "railway_status",
+      "tool": "getTrainStatus",
+      "check": "PASS",
+      "httpStatus": 200,
+      "observedAt": "2026-10-05T07:35:40.624Z",
+      "modelSelectionAccepted": false,
+      "evidence": [
+        {
+          "sourceId": "getTrainStatus:7613ce02-e517-4a99-b110-2ffd042d6eb9",
+          "source": "ODPT",
+          "kind": "railway_status",
+          "dataTimestamp": "2026-10-05T16:34:30+09:00",
+          "retrievedAt": "2026-10-05T07:35:40.372Z",
+          "freshness": "fresh",
+          "dataStatus": "UNKNOWN",
+          "recordCount": 1,
+          "routeCount": null
+        }
+      ],
+      "reply": "Tokaido Line: Unknown\nSource updated: 2026-10-05T16:34:30+09:00\nThe source does not provide a verified delay duration.\nOriginal source notice: Service on schedule\nSource: ODPT\nData status: UNKNOWN"
+    },
+    {
+      "id": "A003",
+      "message": "名古屋駅から金山駅までの電車は遅れていますか？",
+      "locale": "ja",
+      "intent": "railway_status",
+      "tool": "getTrainStatus",
+      "check": "PASS",
+      "httpStatus": 200,
+      "observedAt": "2026-10-05T07:35:40.985Z",
+      "modelSelectionAccepted": false,
+      "evidence": [
+        {
+          "sourceId": "getTrainStatus:aecf6e8c-8dbd-4d89-ad26-49d8fbc776a0",
+          "source": "ODPT",
+          "kind": "railway_status",
+          "dataTimestamp": null,
+          "retrievedAt": "2026-10-05T07:35:40.772Z",
+          "freshness": "unknown",
+          "dataStatus": "UNKNOWN",
+          "recordCount": 0,
+          "routeCount": null
+        }
+      ],
+      "reply": "現在の情報源から運行状態を確定できません。\n情報源: ODPT\nデータ状態: UNKNOWN"
+    },
+    {
+      "id": "A004",
+      "message": "ベビーカーで利用しやすいですか？",
+      "locale": "ja",
+      "intent": "accessibility_requirements",
+      "tool": "getAccessibilityInformation",
+      "check": "PASS",
+      "httpStatus": 200,
+      "observedAt": "2026-10-05T07:35:41.324Z",
+      "modelSelectionAccepted": false,
+      "evidence": [
+        {
+          "sourceId": "getAccessibilityInformation:a20acf37-313a-444b-b5a6-ace2a546f065",
+          "source": "ODPT",
+          "kind": "accessibility",
+          "dataTimestamp": null,
+          "retrievedAt": "2026-10-05T07:35:41.116Z",
+          "freshness": "static",
+          "dataStatus": "UNKNOWN",
+          "recordCount": null,
+          "routeCount": null
+        }
+      ],
+      "reply": "現在の情報源に確認済みのアクセシビリティ情報はありません。\n情報源: ODPT\nデータ状態: UNKNOWN"
+    },
+    {
+      "id": "A005",
+      "message": "名古屋駅から中部国際空港までどう行けばいいですか？",
+      "locale": "ja",
+      "intent": "route_planning",
+      "tool": "searchRoutes",
+      "check": "PASS",
+      "httpStatus": 200,
+      "observedAt": "2026-10-05T07:35:42.292Z",
+      "modelSelectionAccepted": false,
+      "evidence": [
+        {
+          "sourceId": "searchRoutes:2b16e721-bf8d-4926-961d-c71bb12b79e7",
+          "source": "ODPT",
+          "kind": "normalized_routes",
+          "dataTimestamp": null,
+          "retrievedAt": "2026-10-05T07:35:42.083Z",
+          "freshness": "unknown",
+          "dataStatus": "UNAVAILABLE",
+          "recordCount": null,
+          "routeCount": 0
+        }
+      ],
+      "reply": "現在、交通情報源の情報を確認できません。\n情報源: ODPT\nデータ状態: UNAVAILABLE"
+    },
+    {
+      "id": "A006",
+      "message": "Show flights arriving at Haneda",
+      "locale": "en",
+      "intent": "flight_information",
+      "tool": "searchFlight",
+      "check": "PASS",
+      "httpStatus": 200,
+      "observedAt": "2026-10-05T07:35:42.546Z",
+      "modelSelectionAccepted": false,
+      "evidence": [
+        {
+          "sourceId": "searchFlight:13e5715f-acc9-4a03-a76e-8409bc70ed42",
+          "source": "ODPT",
+          "kind": "flight_information",
+          "dataTimestamp": "2026-10-05T16:35:01+09:00",
+          "retrievedAt": "2026-10-05T07:35:42.296Z",
+          "freshness": "fresh",
+          "dataStatus": "VERIFIED",
+          "recordCount": 1,
+          "routeCount": null
+        }
+      ],
+      "reply": "VN384 / NH9714 / DL7477: Scheduled time: 15:05; Actual time: 14:54; Source updated: 2026-10-05T16:35:01+09:00\nSource: ODPT\nData status: VERIFIED"
+    },
+    {
+      "id": "A007",
+      "message": "奥尻のフェリー時刻表を教えてください",
+      "locale": "ja",
+      "intent": "ferry_information",
+      "tool": "searchFerry",
+      "check": "PASS",
+      "httpStatus": 200,
+      "observedAt": "2026-10-05T07:35:42.725Z",
+      "modelSelectionAccepted": false,
+      "evidence": [
+        {
+          "sourceId": "searchFerry:28a4db4f-edbc-4925-b0df-a2b3cfbfdacd",
+          "source": "ODPT GTFS",
+          "kind": "ferry_catalogue",
+          "dataTimestamp": null,
+          "retrievedAt": "2026-10-05T07:35:42.549Z",
+          "freshness": "static",
+          "dataStatus": "INCOMPLETE",
+          "recordCount": null,
+          "routeCount": 1
+        }
+      ],
+      "reply": "江差～奥尻島航路: 奥尻港フェリーターミナル → 江差港フェリーターミナル\n静的な時刻表であり、現在の運航を保証するものではありません\nこの経路を確認するにはデータが不足しています。\n情報源: ODPT GTFS\nデータ状態: INCOMPLETE"
+    },
+    {
+      "id": "A008",
+      "message": "Find DOCOMO bike share stations in Tokyo",
+      "locale": "en",
+      "intent": "bike_sharing",
+      "tool": "searchBikeShare",
+      "check": "PASS",
+      "httpStatus": 200,
+      "observedAt": "2026-10-05T07:35:42.992Z",
+      "modelSelectionAccepted": false,
+      "evidence": [
+        {
+          "sourceId": "searchBikeShare:4d31cbd4-1430-417c-8d15-e66baf292faf",
+          "source": "GBFS",
+          "kind": "bike_information",
+          "dataTimestamp": "2026-10-05T07:35:17.000Z",
+          "retrievedAt": "2026-10-05T07:35:42.764Z",
+          "freshness": "fresh",
+          "dataStatus": "VERIFIED",
+          "recordCount": 6,
+          "routeCount": null
+        }
+      ],
+      "reply": "M3-09.ティップ.クロス TOKYO 渋谷: Available bikes: 2; Available docks: 12; Source updated: 2026-10-05T07:35:17.000Z\nH1-258.TOYOTA ARENA TOKYO: Available bikes: 0; Available docks: 19; Source updated: 2026-10-05T07:35:17.000Z\nH1-215.EC KAMEIDO TOKYO EAST2: Available bikes: 5; Available docks: 0; Source updated: 2026-10-05T07:35:17.000Z\nB4-12.THE TOKYO TOWERS: Available bikes: 8; Available docks: 0; Source updated: 2026-10-05T07:35:17.000Z\nH1-216.EC KAMEIDO TOKYO EAST3: Available bikes: 2; Available docks: 0; Source updated: 2026-10-05T07:35:17.000Z\nH1-214.EC KAMEIDO TOKYO EAST1: Available bikes: 4; Available docks: 0; Source updated: 2026-10-05T07:35:17.000Z\nSource: GBFS\nData status: VERIFIED"
+    },
+    {
+      "id": "A009",
+      "message": "Tell me station information for Tokyo Station",
+      "locale": "en",
+      "intent": "station_information",
+      "tool": "searchRailway",
+      "check": "PASS",
+      "httpStatus": 200,
+      "observedAt": "2026-10-05T07:35:43.431Z",
+      "modelSelectionAccepted": false,
+      "evidence": [
+        {
+          "sourceId": "searchRailway:40a6be55-94e2-412d-8175-e93e89623991",
+          "source": "ODPT",
+          "kind": "station_catalogue",
+          "dataTimestamp": null,
+          "retrievedAt": "2026-10-05T07:35:43.160Z",
+          "freshness": "static",
+          "dataStatus": "INCOMPLETE",
+          "recordCount": null,
+          "routeCount": null
+        }
+      ],
+      "reply": "Station / stop: Tokyo; odpt.Railway:TokyoMetro.Marunouchi\nStation / stop: Tokyo; odpt.Railway:JR-East.YamagataShinkansen\nStation / stop: Tokyo; odpt.Railway:JR-East.JoetsuShinkansen\nStation / stop: Tokyo; odpt.Railway:JR-East.TohokuShinkansen\nSource: ODPT\nData status: INCOMPLETE"
+    },
+    {
+      "id": "A010",
+      "message": "何分くらいですか？",
+      "locale": "ja",
+      "intent": "railway_status",
+      "tool": "getTrainStatus",
+      "history": [
+        {
+          "role": "user",
+          "content": "東海道本線は今遅れていますか？"
+        }
+      ],
+      "check": "PASS",
+      "httpStatus": 200,
+      "observedAt": "2026-10-05T07:35:43.682Z",
+      "modelSelectionAccepted": false,
+      "evidence": [
+        {
+          "sourceId": "getTrainStatus:0055abc1-e484-4c3b-a686-fbc99b38bbd8",
+          "source": "ODPT",
+          "kind": "railway_status",
+          "dataTimestamp": "2026-10-05T16:34:30+09:00",
+          "retrievedAt": "2026-10-05T07:35:43.438Z",
+          "freshness": "fresh",
+          "dataStatus": "UNKNOWN",
+          "recordCount": 1,
+          "routeCount": null
+        }
+      ],
+      "reply": "東海道線: 不明\n情報源の更新時刻: 2026-10-05T16:34:30+09:00\n現在の情報源から遅延時間を確認できません。\n情報源の原文: 平常運転\n情報源: ODPT\nデータ状態: UNKNOWN"
+    }
+  ]
+}

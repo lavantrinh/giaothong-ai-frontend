@@ -1,0 +1,4507 @@
+{
+  "schemaVersion": 1,
+  "capturedAt": "2026-10-05T05:39:32.668Z",
+  "serviceDate": "2026-10-05",
+  "scope": "Bounded source discovery; unfiltered ODPT responses can be truncated; not exhaustive",
+  "configured": {
+    "odpt": true,
+    "ferry": true,
+    "flex": false
+  },
+  "resourceCounts": {
+    "railways": 214,
+    "stations": 1000,
+    "busPatterns": 1000,
+    "busPoles": 10000,
+    "flights": 165
+  },
+  "providerIds": {
+    "railway": [
+      "odpt.Operator:JR-Central",
+      "odpt.Operator:ChibaMonorail",
+      "odpt.Operator:Tokyu",
+      "odpt.Operator:Tobu",
+      "odpt.Operator:Hokuso",
+      "odpt.Operator:Isumi",
+      "odpt.Operator:Seibu",
+      "odpt.Operator:JR-East",
+      "odpt.Operator:Keio",
+      "odpt.Operator:IzuHakone",
+      "odpt.Operator:Aizu",
+      "odpt.Operator:Izukyu",
+      "odpt.Operator:Chichibu",
+      "odpt.Operator:Choshi",
+      "odpt.Operator:Enoden",
+      "odpt.Operator:Fujikyu",
+      "odpt.Operator:Hitachinaka",
+      "odpt.Operator:Hokuetsu",
+      "odpt.Operator:JR-Shikoku",
+      "odpt.Operator:JR-West",
+      "odpt.Operator:Jomo",
+      "odpt.Operator:Joshin",
+      "odpt.Operator:KantoRailway",
+      "odpt.Operator:KashimaRinkai",
+      "odpt.Operator:Keisei",
+      "odpt.Operator:Kominato",
+      "odpt.Operator:MIR",
+      "odpt.Operator:MaihamaResort",
+      "odpt.Operator:Minatomirai",
+      "odpt.Operator:OdakyuHakone",
+      "odpt.Operator:Ryutetsu",
+      "odpt.Operator:SaitamaRailway",
+      "odpt.Operator:SaitamaTransit",
+      "odpt.Operator:SendaiAirportTransit",
+      "odpt.Operator:SendaiMunicipal",
+      "odpt.Operator:Shibayama",
+      "odpt.Operator:ShonanMonorail",
+      "odpt.Operator:TWR",
+      "odpt.Operator:TamaMonorail",
+      "odpt.Operator:Toei",
+      "odpt.Operator:TokyoMetro",
+      "odpt.Operator:TokyoMonorail",
+      "odpt.Operator:UtsunomiyaLightRail",
+      "odpt.Operator:WataraseKeikoku",
+      "odpt.Operator:Yagan",
+      "odpt.Operator:YokohamaMunicipal",
+      "odpt.Operator:YokohamaSeaside",
+      "odpt.Operator:Yurikamome",
+      "odpt.Operator:Sotetsu",
+      "odpt.Operator:Keikyu",
+      "odpt.Operator:Odakyu",
+      "odpt.Operator:ToyoRapid"
+    ],
+    "bus": [
+      "odpt.Operator:KokusaiKogyoBus",
+      "odpt.Operator:TobuBus",
+      "odpt.Operator:Kanachu"
+    ],
+    "flight": [
+      "odpt.Operator:AFR",
+      "odpt.Operator:DKH",
+      "odpt.Operator:UAE",
+      "odpt.Operator:JAL",
+      "odpt.Operator:ANA",
+      "odpt.Operator:THA",
+      "odpt.Operator:HKE",
+      "odpt.Operator:CQH",
+      "odpt.Operator:AAR",
+      "odpt.Operator:QTR",
+      "odpt.Operator:KAL",
+      "odpt.Operator:VJC",
+      "odpt.Operator:PAL",
+      "odpt.Operator:APJ",
+      "odpt.Operator:TGW",
+      "odpt.Operator:TTW",
+      "odpt.Operator:QFA",
+      "odpt.Operator:CAL",
+      "odpt.Operator:CCA",
+      "odpt.Operator:CES",
+      "odpt.Operator:AIC",
+      "odpt.Operator:BAW",
+      "odpt.Operator:SIA",
+      "odpt.Operator:DLH",
+      "odpt.Operator:CPA",
+      "odpt.Operator:CSN",
+      "odpt.Operator:EVA",
+      "odpt.Operator:SAS",
+      "odpt.Operator:GIA",
+      "odpt.Operator:AAL",
+      "odpt.Operator:ITY",
+      "odpt.Operator:CSH",
+      "odpt.Operator:DAL",
+      "odpt.Operator:UAL",
+      "odpt.Operator:HVN",
+      "odpt.Operator:ACA",
+      "odpt.Operator:ASA",
+      "odpt.Operator:THY",
+      "odpt.Operator:FIN",
+      "odpt.Operator:XAX"
+    ]
+  },
+  "scheduleSamples": {
+    "railway": [
+      {
+        "@id": "urn:ucode:_00001C000000000000010000039A3C5F",
+        "@type": "odpt:TrainTimetable",
+        "dc:date": "2026-07-03T14:00:00+09:00",
+        "@context": "http://vocab.odpt.org/context_odpt_TrainTimetable.jsonld",
+        "dct:issued": "2026-03-14",
+        "odpt:train": "odpt.Train:Tobu.Isesaki.322E",
+        "owl:sameAs": "odpt.TrainTimetable:Tobu.Isesaki.322E.Weekday",
+        "odpt:railway": "odpt.Railway:Tobu.Isesaki",
+        "odpt:calendar": "odpt.Calendar:Weekday",
+        "odpt:operator": "odpt.Operator:Tobu",
+        "odpt:trainType": "odpt.TrainType:Tobu.Local",
+        "odpt:trainNumber": "322E",
+        "odpt:originStation": [
+          "odpt.Station:Tobu.Isesaki.Isesaki"
+        ],
+        "odpt:railDirection": "odpt.RailDirection:Inbound",
+        "odpt:destinationStation": [
+          "odpt.Station:Tobu.Isesaki.Ota"
+        ],
+        "odpt:trainTimetableObject": [
+          {
+            "odpt:departureTime": "08:09",
+            "odpt:departureStation": "odpt.Station:Tobu.Isesaki.Isesaki"
+          },
+          {
+            "odpt:arrivalTime": "08:12",
+            "odpt:departureTime": "08:12",
+            "odpt:arrivalStation": "odpt.Station:Tobu.Isesaki.ShinIsesaki",
+            "odpt:departureStation": "odpt.Station:Tobu.Isesaki.ShinIsesaki"
+          },
+          {
+            "odpt:arrivalTime": "08:16",
+            "odpt:departureTime": "08:16",
+            "odpt:arrivalStation": "odpt.Station:Tobu.Isesaki.Goshi",
+            "odpt:departureStation": "odpt.Station:Tobu.Isesaki.Goshi"
+          },
+          {
+            "odpt:arrivalTime": "08:19",
+            "odpt:departureTime": "08:20",
+            "odpt:arrivalStation": "odpt.Station:Tobu.Isesaki.Sakaimachi",
+            "odpt:departureStation": "odpt.Station:Tobu.Isesaki.Sakaimachi"
+          },
+          {
+            "odpt:arrivalTime": "08:23",
+            "odpt:departureTime": "08:24",
+            "odpt:arrivalStation": "odpt.Station:Tobu.Isesaki.Serada",
+            "odpt:departureStation": "odpt.Station:Tobu.Isesaki.Serada"
+          },
+          {
+            "odpt:arrivalTime": "08:27",
+            "odpt:departureTime": "08:27",
+            "odpt:arrivalStation": "odpt.Station:Tobu.Isesaki.Kizaki",
+            "odpt:departureStation": "odpt.Station:Tobu.Isesaki.Kizaki"
+          },
+          {
+            "odpt:arrivalTime": "08:31",
+            "odpt:departureTime": "08:31",
+            "odpt:arrivalStation": "odpt.Station:Tobu.Isesaki.Hosoya",
+            "odpt:departureStation": "odpt.Station:Tobu.Isesaki.Hosoya"
+          },
+          {
+            "odpt:arrivalTime": "08:35",
+            "odpt:arrivalStation": "odpt.Station:Tobu.Isesaki.Ota"
+          }
+        ],
+        "retrievedAt": "2026-10-05T05:39:34.902Z",
+        "source": "ODPT",
+        "sourceTimestamp": "2026-07-03T14:00:00+09:00",
+        "freshness": "expired"
+      },
+      {
+        "@id": "urn:ucode:_00001C000000000000010000039A3C60",
+        "@type": "odpt:TrainTimetable",
+        "dc:date": "2026-07-03T14:00:00+09:00",
+        "@context": "http://vocab.odpt.org/context_odpt_TrainTimetable.jsonld",
+        "dct:issued": "2026-03-14",
+        "odpt:train": "odpt.Train:Tobu.Isesaki.323E",
+        "owl:sameAs": "odpt.TrainTimetable:Tobu.Isesaki.323E.SaturdayHoliday",
+        "odpt:railway": "odpt.Railway:Tobu.Isesaki",
+        "odpt:calendar": "odpt.Calendar:SaturdayHoliday",
+        "odpt:operator": "odpt.Operator:Tobu",
+        "odpt:trainType": "odpt.TrainType:Tobu.Local",
+        "odpt:trainNumber": "323E",
+        "odpt:originStation": [
+          "odpt.Station:Tobu.Isesaki.Ota"
+        ],
+        "odpt:railDirection": "odpt.RailDirection:Outbound",
+        "odpt:destinationStation": [
+          "odpt.Station:Tobu.Isesaki.Isesaki"
+        ],
+        "odpt:trainTimetableObject": [
+          {
+            "odpt:departureTime": "09:14",
+            "odpt:departureStation": "odpt.Station:Tobu.Isesaki.Ota"
+          },
+          {
+            "odpt:arrivalTime": "09:17",
+            "odpt:departureTime": "09:17",
+            "odpt:arrivalStation": "odpt.Station:Tobu.Isesaki.Hosoya",
+            "odpt:departureStation": "odpt.Station:Tobu.Isesaki.Hosoya"
+          },
+          {
+            "odpt:arrivalTime": "09:21",
+            "odpt:departureTime": "09:21",
+            "odpt:arrivalStation": "odpt.Station:Tobu.Isesaki.Kizaki",
+            "odpt:departureStation": "odpt.Station:Tobu.Isesaki.Kizaki"
+          },
+          {
+            "odpt:arrivalTime": "09:24",
+            "odpt:departureTime": "09:25",
+            "odpt:arrivalStation": "odpt.Station:Tobu.Isesaki.Serada",
+            "odpt:departureStation": "odpt.Station:Tobu.Isesaki.Serada"
+          },
+          {
+            "odpt:arrivalTime": "09:27",
+            "odpt:departureTime": "09:28",
+            "odpt:arrivalStation": "odpt.Station:Tobu.Isesaki.Sakaimachi",
+            "odpt:departureStation": "odpt.Station:Tobu.Isesaki.Sakaimachi"
+          },
+          {
+            "odpt:arrivalTime": "09:32",
+            "odpt:departureTime": "09:32",
+            "odpt:arrivalStation": "odpt.Station:Tobu.Isesaki.Goshi",
+            "odpt:departureStation": "odpt.Station:Tobu.Isesaki.Goshi"
+          },
+          {
+            "odpt:arrivalTime": "09:36",
+            "odpt:departureTime": "09:36",
+            "odpt:arrivalStation": "odpt.Station:Tobu.Isesaki.ShinIsesaki",
+            "odpt:departureStation": "odpt.Station:Tobu.Isesaki.ShinIsesaki"
+          },
+          {
+            "odpt:arrivalTime": "09:39",
+            "odpt:arrivalStation": "odpt.Station:Tobu.Isesaki.Isesaki"
+          }
+        ],
+        "retrievedAt": "2026-10-05T05:39:34.902Z",
+        "source": "ODPT",
+        "sourceTimestamp": "2026-07-03T14:00:00+09:00",
+        "freshness": "expired"
+      }
+    ],
+    "bus": [
+      {
+        "@id": "urn:ucode:_00001C00000000000001000003D41234",
+        "@type": "odpt:BusTimetable",
+        "dc:date": "2026-07-28T16:06:08+09:00",
+        "@context": "http://vocab.odpt.org/context_odpt_BusTimetable.jsonld",
+        "dc:title": "川25",
+        "odpt:note": "川25:川口駅－横道－安行出羽:52325000:1:平日:18:45:19:22",
+        "owl:sameAs": "odpt.BusTimetable:KokusaiKogyoBus.Kawa25.52325000.1.63710051.Weekday",
+        "odpt:calendar": "odpt.Calendar:Weekday",
+        "odpt:operator": "odpt.Operator:KokusaiKogyoBus",
+        "odpt:busroutePattern": "odpt.BusroutePattern:KokusaiKogyoBus.Kawa25.52325000.1",
+        "odpt:busTimetableObject": [
+          {
+            "odpt:note": "川口駅東口:901:12",
+            "odpt:index": 0,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": false,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": null,
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.KawaguchiEkiHigashiguchi.901.12",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "18:45",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "六間道路（川口市）:902:1",
+            "odpt:index": 1,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "18:46",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.RokuKenDouro.902.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "18:46",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "栄町一丁目（川口市）:903:1",
+            "odpt:index": 2,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "18:47",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.SakaeMachiIchiChoume.903.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "18:47",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "中の橋:904:1",
+            "odpt:index": 3,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "18:48",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.Nakanohashi.904.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "18:48",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "川口工業総合病院:905:1",
+            "odpt:index": 4,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "18:49",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.KawaguchiKougyouSougouByouin.905.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "18:49",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "末広一丁目:906:1",
+            "odpt:index": 5,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "18:50",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.SuehiroIchiChoume.906.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "18:50",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "十二月田中学校:1134:1",
+            "odpt:index": 6,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "18:51",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.JuunigatsuTanakaGakkou.1134.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "18:51",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "朝日一丁目:907:1",
+            "odpt:index": 7,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "18:52",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.AsahiIchiChoume.907.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "18:52",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "朝日三丁目:908:1",
+            "odpt:index": 8,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "18:53",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.AsahiSanChoume.908.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "18:53",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "朝日環境センター:909:1",
+            "odpt:index": 9,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "18:54",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.AsahiKankyouSenta-.909.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "18:54",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "八幡木:910:1",
+            "odpt:index": 10,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "18:56",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.Hachimangi.910.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "18:56",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "江戸袋:911:1",
+            "odpt:index": 11,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "18:57",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.Edobukuro.911.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "18:57",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "蓮沼:912:1",
+            "odpt:index": 12,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "19:00",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.Hasunuma.912.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "19:00",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "西沼:913:1",
+            "odpt:index": 13,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "19:00",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.Nishinuma.913.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "19:00",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "新郷農協:914:1",
+            "odpt:index": 14,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "19:03",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.ShingouNoukyou.914.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "19:03",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "新郷支所:915:1",
+            "odpt:index": 15,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "19:04",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.ShingouShisho.915.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "19:04",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "貝塚:921:1",
+            "odpt:index": 16,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "19:05",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.Kaiduka.921.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "19:05",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "峯（川口市）:922:1",
+            "odpt:index": 17,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "19:07",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.Mine.922.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "19:07",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "横道:923:3",
+            "odpt:index": 18,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "19:08",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.Yokomichi.923.3",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "19:08",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "安行小山:1116:1",
+            "odpt:index": 19,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "19:12",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.Angyoukoyama.1116.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "19:12",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "安行北谷:1117:1",
+            "odpt:index": 20,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "19:12",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.Angyoukitaya.1117.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "19:12",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "安行原団地:1118:1",
+            "odpt:index": 21,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "19:13",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.AngyouharaDanchi.1118.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "19:13",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "安行診療所入口:1119:1",
+            "odpt:index": 22,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "19:14",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.AngyouShinryouShoIriguchi.1119.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "19:14",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "安行川口青果市場:1016:1",
+            "odpt:index": 23,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "19:15",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.AngyouKawaguchiSeikaShijou.1016.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "19:15",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "川口緑化センター:1100:1",
+            "odpt:index": 24,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "19:16",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.KawaguchiRyokukaSenta-.1100.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "19:16",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "南公園（川口市安行出羽）:1101:1",
+            "odpt:index": 25,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "19:17",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.Minamikouen.1101.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "19:17",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "安行出羽:1102:99",
+            "odpt:index": 26,
+            "odpt:canGetOn": false,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "19:22",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.Angyoudewa.1102.99",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": null,
+            "odpt:destinationSign": null
+          }
+        ],
+        "retrievedAt": "2026-10-05T05:39:36.444Z",
+        "source": "ODPT",
+        "sourceTimestamp": "2026-07-28T16:06:08+09:00",
+        "freshness": "expired"
+      },
+      {
+        "@id": "urn:ucode:_00001C00000000000001000003D42773",
+        "@type": "odpt:BusTimetable",
+        "dc:date": "2026-07-28T16:06:08+09:00",
+        "@context": "http://vocab.odpt.org/context_odpt_BusTimetable.jsonld",
+        "dc:title": "赤02",
+        "odpt:note": "赤02:赤羽駅西口（赤02）成増駅北口:20902000:1:土曜:12:36:13:16",
+        "owl:sameAs": "odpt.BusTimetable:KokusaiKogyoBus.Aka02.20902000.1.14390048.Saturday",
+        "odpt:calendar": "odpt.Calendar:Saturday",
+        "odpt:operator": "odpt.Operator:KokusaiKogyoBus",
+        "odpt:busroutePattern": "odpt.BusroutePattern:KokusaiKogyoBus.Aka02.20902000.1",
+        "odpt:busTimetableObject": [
+          {
+            "odpt:note": "赤羽駅西口:501:7",
+            "odpt:index": 0,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": false,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": null,
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.AkahaneEkiNishiguchi.501.7",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "12:36",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "赤羽台坂下:502:1",
+            "odpt:index": 1,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "12:36",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.AkabanedaiSakashita.502.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "12:36",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "赤羽台三丁目:503:1",
+            "odpt:index": 2,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "12:37",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.AkabanedaiSanChoume.503.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "12:37",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "八幡小学校北:591:3",
+            "odpt:index": 3,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "12:38",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.YahataShougakkouKita.591.3",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "12:38",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "東京北医療センター入口:374:1",
+            "odpt:index": 4,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "12:39",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.ToukyouKitaIryouSenta-Iriguchi.374.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "12:39",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "北赤羽駅入口:307:1",
+            "odpt:index": 5,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "12:41",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.KitaAkahaneEkiIriguchi.307.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "12:41",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "区境（北区赤羽北・板橋区小豆沢）:308:1",
+            "odpt:index": 6,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "12:41",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.KuSakai.308.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "12:41",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "小豆沢公園:309:1",
+            "odpt:index": 7,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "12:42",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.AzusawaKouen.309.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "12:42",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "小豆沢通り:310:1",
+            "odpt:index": 8,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "12:43",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.AzusawaDoori.310.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "12:43",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "志村坂下:311:3",
+            "odpt:index": 9,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "12:45",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.ShimuraSakashita.311.3",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "12:45",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "坂下一丁目:408:1",
+            "odpt:index": 10,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "12:46",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.SakashitaIchiChoume.408.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "12:46",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "志村三丁目駅:312:3",
+            "odpt:index": 11,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "12:51",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.ShimuraSanChoumeEki.312.3",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "12:51",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "志村四中:313:1",
+            "odpt:index": 12,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "12:51",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.ShimuraYonNaka.313.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "12:51",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "相生橋:314:1",
+            "odpt:index": 13,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "12:52",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.Aioibashi.314.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "12:52",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "蓮根一丁目:315:3",
+            "odpt:index": 14,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "12:53",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.RenkonIchiChoume.315.3",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "12:53",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "志村健康福祉センター入口:316:1",
+            "odpt:index": 15,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "12:54",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.ShimuraKenkouFukushiSenta-Iriguchi.316.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "12:54",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "西台交差点:317:1",
+            "odpt:index": 16,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "12:55",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.NishidaiKousaten.317.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "12:55",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "大東文化大学:318:1",
+            "odpt:index": 17,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "12:58",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.Daitoubunkadaigaku.318.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "12:58",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "徳丸七丁目:319:1",
+            "odpt:index": 18,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "12:59",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.TokumaruNanaChoume.319.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "12:59",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "紅梅小学校:320:1",
+            "odpt:index": 19,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "13:00",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.KoubaiShougakkou.320.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "13:00",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "徳丸西:321:1",
+            "odpt:index": 20,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "13:01",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.TokumaruNishi.321.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "13:01",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "四葉町:322:1",
+            "odpt:index": 21,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "13:06",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.YotsubaMachi.322.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "13:06",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "赤塚八丁目:323:1",
+            "odpt:index": 22,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "13:07",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.AkatsukaHachiChoume.323.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "13:07",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "赤塚庁舎:324:1",
+            "odpt:index": 23,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "13:08",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.AkatsukaChousha.324.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "13:08",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "赤塚小学校:325:1",
+            "odpt:index": 24,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "13:09",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.AkatsukaShougakkou.325.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "13:09",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "六道の辻:326:1",
+            "odpt:index": 25,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "13:10",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.RokudouNoTsuji.326.1",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "13:10",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "成増三丁目:327:2",
+            "odpt:index": 26,
+            "odpt:canGetOn": true,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "13:13",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.NarimasuSanChoume.327.2",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": "13:13",
+            "odpt:destinationSign": null
+          },
+          {
+            "odpt:note": "成増駅北口:328:99",
+            "odpt:index": 27,
+            "odpt:canGetOn": false,
+            "odpt:canGetOff": true,
+            "odpt:isMidnight": false,
+            "odpt:arrivalTime": "13:16",
+            "odpt:busstopPole": "odpt.BusstopPole:KokusaiKogyoBus.NarimasuEkiKitaguchi.328.99",
+            "odpt:isNonStepBus": null,
+            "odpt:departureTime": null,
+            "odpt:destinationSign": null
+          }
+        ],
+        "retrievedAt": "2026-10-05T05:39:36.444Z",
+        "source": "ODPT",
+        "sourceTimestamp": "2026-07-28T16:06:08+09:00",
+        "freshness": "expired"
+      }
+    ]
+  },
+  "observations": [
+    {
+      "resource": "ODPT Railway",
+      "status": "AVAILABLE",
+      "count": 214
+    },
+    {
+      "resource": "ODPT Station",
+      "status": "AVAILABLE",
+      "count": 1000
+    },
+    {
+      "resource": "ODPT BusroutePattern",
+      "status": "AVAILABLE",
+      "count": 1000
+    },
+    {
+      "resource": "ODPT BusstopPole",
+      "status": "AVAILABLE",
+      "count": 10000
+    },
+    {
+      "resource": "ODPT FlightInformationDeparture",
+      "status": "AVAILABLE",
+      "count": 165
+    },
+    {
+      "resource": "ODPT Airport",
+      "status": "AVAILABLE",
+      "count": 257
+    },
+    {
+      "resource": "ODPT Train positions",
+      "status": "AVAILABLE",
+      "count": 588
+    },
+    {
+      "resource": "ODPT Bus positions",
+      "status": "EMPTY",
+      "count": 0
+    },
+    {
+      "resource": "ODPT FlightInformationArrival",
+      "status": "AVAILABLE",
+      "count": 164
+    },
+    {
+      "resource": "ODPT FlightSchedule",
+      "status": "AVAILABLE",
+      "count": 699
+    },
+    {
+      "resource": "ODPT TrainInformation",
+      "status": "AVAILABLE",
+      "count": 121
+    },
+    {
+      "resource": "ODPT TrainTimetable unfiltered bounded response",
+      "status": "AVAILABLE",
+      "count": 1000
+    },
+    {
+      "resource": "ODPT provider stations odpt.Operator:Tobu",
+      "status": "AVAILABLE",
+      "count": 220
+    },
+    {
+      "resource": "ODPT TrainTimetable odpt.Railway:Tobu.Isesaki",
+      "status": "AVAILABLE",
+      "count": 698
+    },
+    {
+      "resource": "ODPT provider stations odpt.Operator:Tobu",
+      "status": "AVAILABLE",
+      "count": 220
+    },
+    {
+      "resource": "ODPT TrainTimetable odpt.Railway:Tobu.Kinugawa",
+      "status": "AVAILABLE",
+      "count": 138
+    },
+    {
+      "resource": "ODPT provider stations odpt.Operator:Tobu",
+      "status": "AVAILABLE",
+      "count": 220
+    },
+    {
+      "resource": "ODPT TrainTimetable odpt.Railway:Tobu.Koizumi",
+      "status": "AVAILABLE",
+      "count": 126
+    },
+    {
+      "resource": "ODPT provider stations odpt.Operator:Tobu",
+      "status": "AVAILABLE",
+      "count": 220
+    },
+    {
+      "resource": "ODPT TrainTimetable odpt.Railway:Tobu.Kiryu",
+      "status": "AVAILABLE",
+      "count": 164
+    },
+    {
+      "resource": "ODPT BusTimetable unfiltered bounded response",
+      "status": "AVAILABLE",
+      "count": 1000
+    },
+    {
+      "resource": "ODPT source bus pattern odpt.BusroutePattern:KokusaiKogyoBus.Kawa25.52325000.1",
+      "status": "AVAILABLE",
+      "count": 1
+    },
+    {
+      "resource": "ODPT provider bus poles odpt.Operator:KokusaiKogyoBus",
+      "status": "AVAILABLE",
+      "count": 4944
+    },
+    {
+      "resource": "ODPT BusTimetable odpt.BusroutePattern:KokusaiKogyoBus.Kawa25.52325000.1",
+      "status": "AVAILABLE",
+      "count": 96
+    },
+    {
+      "resource": "ODPT source bus pattern odpt.BusroutePattern:KokusaiKogyoBus.Aka02.20902000.1",
+      "status": "AVAILABLE",
+      "count": 1
+    },
+    {
+      "resource": "ODPT provider bus poles odpt.Operator:KokusaiKogyoBus",
+      "status": "AVAILABLE",
+      "count": 4944
+    },
+    {
+      "resource": "ODPT BusTimetable odpt.BusroutePattern:KokusaiKogyoBus.Aka02.20902000.1",
+      "status": "AVAILABLE",
+      "count": 240
+    },
+    {
+      "resource": "ODPT source bus pattern odpt.BusroutePattern:KokusaiKogyoBus.Ura04-2.72504201.1",
+      "status": "AVAILABLE",
+      "count": 1
+    },
+    {
+      "resource": "ODPT provider bus poles odpt.Operator:KokusaiKogyoBus",
+      "status": "AVAILABLE",
+      "count": 4944
+    },
+    {
+      "resource": "ODPT BusTimetable odpt.BusroutePattern:KokusaiKogyoBus.Ura04-2.72504201.1",
+      "status": "AVAILABLE",
+      "count": 125
+    },
+    {
+      "resource": "ODPT Ferry GTFS routes",
+      "status": "AVAILABLE",
+      "count": 1
+    },
+    {
+      "resource": "Ferry ports [01]江差～奥尻島航路",
+      "status": "AVAILABLE",
+      "count": 2
+    },
+    {
+      "resource": "Ferry departures [01]江差～奥尻島航路 2026-10-05 [02]奥尻港フェリーターミナル",
+      "status": "AVAILABLE",
+      "count": 2
+    },
+    {
+      "resource": "Ferry arrivals [01]江差～奥尻島航路 2026-10-05 [01]江差港フェリーターミナル",
+      "status": "AVAILABLE",
+      "count": 2
+    },
+    {
+      "resource": "Ferry departures [01]江差～奥尻島航路 2026-10-05 [01]江差港フェリーターミナル",
+      "status": "AVAILABLE",
+      "count": 2
+    },
+    {
+      "resource": "Ferry arrivals [01]江差～奥尻島航路 2026-10-05 [02]奥尻港フェリーターミナル",
+      "status": "AVAILABLE",
+      "count": 2
+    },
+    {
+      "resource": "Ferry departures [01]江差～奥尻島航路 2026-10-06 [02]奥尻港フェリーターミナル",
+      "status": "AVAILABLE",
+      "count": 2
+    },
+    {
+      "resource": "Ferry arrivals [01]江差～奥尻島航路 2026-10-06 [01]江差港フェリーターミナル",
+      "status": "AVAILABLE",
+      "count": 2
+    },
+    {
+      "resource": "Ferry departures [01]江差～奥尻島航路 2026-10-06 [01]江差港フェリーターミナル",
+      "status": "AVAILABLE",
+      "count": 2
+    },
+    {
+      "resource": "Ferry arrivals [01]江差～奥尻島航路 2026-10-06 [02]奥尻港フェリーターミナル",
+      "status": "AVAILABLE",
+      "count": 2
+    },
+    {
+      "resource": "Ferry departures [01]江差～奥尻島航路 2026-10-07 [02]奥尻港フェリーターミナル",
+      "status": "AVAILABLE",
+      "count": 2
+    },
+    {
+      "resource": "Ferry arrivals [01]江差～奥尻島航路 2026-10-07 [01]江差港フェリーターミナル",
+      "status": "AVAILABLE",
+      "count": 2
+    },
+    {
+      "resource": "Ferry departures [01]江差～奥尻島航路 2026-10-07 [01]江差港フェリーターミナル",
+      "status": "AVAILABLE",
+      "count": 2
+    },
+    {
+      "resource": "Ferry arrivals [01]江差～奥尻島航路 2026-10-07 [02]奥尻港フェリーターミナル",
+      "status": "AVAILABLE",
+      "count": 2
+    },
+    {
+      "resource": "GBFS docomo-tokyo",
+      "status": "AVAILABLE",
+      "count": 1913
+    },
+    {
+      "resource": "GBFS docomo",
+      "status": "AVAILABLE",
+      "count": 6182
+    },
+    {
+      "resource": "GBFS hellocycling",
+      "status": "AVAILABLE",
+      "count": 15362
+    }
+  ],
+  "ferryEvidence": {
+    "source": "ODPT GTFS",
+    "scheduleSource": "https://api.odpt.org/api/v4/files/odpt/OkushiriIslandFerry/Okushiri_Esashi_Ferry_Route.zip",
+    "requestedFeedVersion": "20260101",
+    "sha256": "972b90036ef6ccd166a472758a7fe2c5674abb8a3860b4f97eefc4d726ead88a",
+    "archiveBase64": "UEsDBBQAAAAIALt8n1vyQVhLsQAAAOEAAAAKAAAAYWdlbmN5LnR4dEtMT81LrozPTNFJhLDyEnNTYezSohwYsyQzN7UqPw8ulZOYlw5jF2QgSaQlFqUia0zNTczM4TIzMTEwMDA0MLA0MTHVedy06nHT+sdN2x83AxmLHjctedy88nHz5sfNnY+bpz5uWg4Sb97zbMGqp3v6n+yZ9XzJPp2MkpKCYit9/YzUxKISoO0paalFRZV6WQX6Oo7FmYn6IfnZlfk6WYk6BobGlua6RrrGhsaGOjpcAFBLAwQUAAAACAC7fJ9bQNUZsuwAAAD8AgAADAAAAGNhbGVuZGFyLnR4dH2RTU7EMAxG93OWVrLd9CenGVUkiC4oUpqCOM3cAIkVJ4JzYCcxEouxsshbfE/xFx8xvW4P8bqF7vllD+t7l894yP0Ww14pP52pwGPa5DrWfKYCZzGOvKZ8DWuOXdxDgQsBTYCAPQwD/nzevr8+Ovx3NFGBU9Vx4jhy9x2nDqeaQ2MPI0yGQ2MFTl0azD1MA9x3OFGBU9WZZbbF6jPrbIv28eJ4MPp4+AOnziiO0YcTCpM63MejMZvXPpxqDpI4g+EgKQzqOHEWy3EKizqeHTLf8Q1I3yHXI1r74UQBSRUHif8aydiPJBrwfn4BUEsDBBQAAAAIALt8n1tipB4gIQAAAB8AAAASAAAAY2FsZW5kYXJfZGF0ZXMudHh0K04tKstMTo3PTNFJSSxJ1UmtSE4tKMnMz4svqSxI5QIAUEsDBBQAAAAIALt8n1utZprn8wAAAO4BAAATAAAAZmFyZV9hdHRyaWJ1dGVzLnR4dEtLLEqNz0zRKSjKTE7VSS4tKkrNS66ML6ksSNUpSKzMTc0ric9NLcnIT9EpKUrMK05LLSrWSUwHK8pEiMWnlBYllmTm5+kkJyZl5sXnJeamckUbGBibmBnERhsYxj7bOP/p9nXv9857unTp0w27n27e9qJj1Yvt6+OjDYxiIWLPdqx/3Dz1cdPyx82rHjfvedy0H0Q2z3/c3PW4eTVQK8Ic/ErjjZ6v7XzRvur5lI1Pd6x9v6fj6ZLlT3bter+nUwfkHh2vgEgdQx0DHTMTEwMDA0MDA0sTE1MdHZy6QB4xNLMYDB7Z0A/1CMg9RHsEposLAFBLAwQUAAAACAC7fJ9bWf3zH8QAAABCBAAADgAAAGZhcmVfcnVsZXMudHh0S0ssSo3PTNEpyi8tATPyizLTM/NArJTU4pLMvMSSzHwwNzk/ryQxM68YyOaKNjAwNjEziI02MIx9tnH+0+3r3u+d93Tp0qcbdj/dvO1Fx6oX29fHRxsYxULEnu1Y/7h56uOm5Y+bVz1u3vO4aT+IbJ7/uLnrcfNqoFaEOfiVxhs9X9v5on3V8ykbn+5Y+35Px9Mly5/s2vV+T6cOPqfoEOsUHWIdojMEg4BInxEdVqAgMDSzGAxBsKF/4FLBEAsCqqcCAFBLAwQUAAAACAC7fJ9bgSLkfbAAAADqAAAADQAAAGZlZWRfaW5mby50eHRVjr0OgjAUhXeepYGCiYMvQypcBFIKKcXEtZ2cnFycjCExsjg4uBBf5vrzGlZxkO07X05OTgIQh1Uz51mdggwFK4AkY9dIPijOxGKgWjGpwpipXxlE/JeWIOusFEOISqFYpEIoWMbHyg47qDvUZ9RXNBYOqFs0JzQXNGs0W9THjzf9c989+s29373aG0mVquqZ56VgX9hTcQJSrty88kjOSECDKfWp/wU/mFhwKSHOG1BLAwQUAAAACAC7fJ9bWglNC3wAAACmAAAACwAAAHBheWxvYWQudHh0K0iszEnMT4nPTNFJTiyKT8zJyS9PhbALgFL5iSnxOZm5mSU6xcn5+SWpCBW5+SX5RcmVyTmpcKGcxKL01HgsEjCTUlKLk7miDQxjn22c/3T7uvd75z1duvTpht1PN2970bHqxfb1z1f2vtjTqWOoY2isZwCigPD9nn4uAFBLAwQUAAAACAC7fJ9boHJsPAUCAADuFAAAGwAAAHBheWxvYWRfZmFyZV9hdHRyaWJ1dGVzLnR4dNWYQUvjQBiG7/6WOcwkM5PkL3ja61JKCEl0AyYtMT0UPFhz0PayFxcvsoJYXLq4WgUtbcUfM03NrX/B2iVJYZlIyh78LjmEN1/ehychM2la7b2G5Zg7VuianoOaoWe7yG6FoRvYbTNqN13UtNq+G0Sm70bfGg6KQivY33HDfWTtrkJecc50WqEVeY3g/aLV4MDyXeQF9l7L8YJdczU/u9vWfHiRPP1ZPP9M+v3kbpI8PKYng/Tp9kD15+eD+fgQEa4aGG1/+YoIwohTijEmGBuUMoTyVA1jlXJcr2FSl800a1ip/z03H92K+Ic4uhbxQMRTcfTyfowvRNwT8e/lpcWc8qipvN500+PB6+kwGd0spifJ1fVsPF5Mu/8TjXD9M6Ddff8IjWalFaJyKRqFaK06GhhrLEfTsCpFYxCtVUcDY41npVVK5Q8kh2itOhoYa1pWmhKiSNE0iNaqo4Gxpudomib/ZOsQrVVHA2PNyEozVSVSNAOitepoYKwRnLMZOpWyFTFI3jaBg2OOZK05L1kjFzFQ5jaAg2NOyVpriq7L4RSQ5jaAg2Mu/0+gGUscKRzIPyWbwMEx54vOqej8Srr3yeWZ6JwhzuTL5n/T8snLIunkMp30EDGYdGKRKnt1mG1nezGjpN1armSDwHCeYrom3yKs5T6YNpv0Z6MeKlu6rue23gBQSwMEFAAAAAgAu3yfW1IbbyA9AQAArBIAABYAAABwYXlsb2FkX2ZhcmVfcnVsZXMudHh0zdbLSsNAFIDhvc/SRVKNl2eRUoaklQGbkTQuBBems9B2rXQjFgpBiWC9gC2m4sOcTpidr2Avm26KJyiHswmTZMj8fDBhTsTZsRJBvSmiRl0GlUidxsuBiuSRDBejoNGOZShiqZa3vgpjIcP2fLxVvAzM+On7886kqXnOzdu7vcrseHS+3Spus+LjonLouLVNs+Yvq7XVs2IyAn0DnXvQGegpdL4WVz0A3QP9uPaVXyb+vQi5EDp9c9EOOyNsEZ2Rx84IW0RntMvOCFtEZ7THzghbRGe0z84IW0RndMDOCFtEZ+Q67JDQSYRKLj8lbBKhUpWfEjaJUInfcRudRKjUguQakgfTfTXDPiR9Rlpl0+jU7GVm86HNe3y00EmU/ynP99ntQXwU4Uncc/hJlYgilprl6WzCaO+ViPp3qR9QSwMEFAAAAAgAu3yfWzibFoypAAAA8gAAAAoAAAByb3V0ZXMudHh0K8ovLUmNz0zRSUxPzUuuBLGKwELFGflFJfF5ibmpUIGc/Lx0ZH5KanEylFlSWQATLS3KgbKS83Pyi2AKUitKIAJc0QaGsc82zn+6fd37vfOeLl36dMPup5u3vehY9WL7eh0zExMDAwNDAwNLExNTHR2c6nRMdDJKSgqKrfT1M1ITi0pyEvNS0lKLiir1sgr0SzJzU0sSk3JSwSxjfR2gkQZubjpuYMAFAFBLAwQUAAAACAC7fJ9b8z6gGo8DAACXDQAACgAAAHNoYXBlcy50eHR1l02OHDcMRvc+i9AQSUkkTzMYZBqIAcNxMmMfwQfwBbLy1rBXXuQ2BsbnyCeVSt0LcVfV/Vp/jxTZz38+frg+vH1Kz+Phw8vDu8eXu5e/3t9enq9/f7y+/+M6P3l6+/zy8PLP46fru+vTm9evX1+///fr85ffP/59/fktFb6QllY0kfilkopbymnPVc52cs3wGHLSJmdMkjjiZM1rpXiSiKt5jdcKpxJwrRBPzqlqqgGn5ItT0dQiTn3Oy7lISRpwVmSOx9iwJ4s41TI5NtbkAefEJydYbKJIiEs7Jy54SxQZ8aYLLB0MlFjW5ifow3YAEtEJ1sKSKJBiVEqdYMuO3wRWjNZeNDviIrACLp+nY7kvItBi2UQOULJgWgq8YDyaoALEYyCGETgH2BC5EMN7MdnJ6gFiQMhOvBeTi1OmA7TWEJW8F5MzIw0GiCDCInjnhS6u1fwY0Nkcx807LwCZs0JvyZcsoogH3nmhiyFQuQ2QsFZkPe/EAFRXnRxOtCbeeelcszJB7jmbeOdlgNzzaoB4whJ3XjpY6zk1s1ZKsvMyQOnBeICGSJedlwFy93KASMckOy8DhMMFIt5kL8ZwyVZbazSAezEAec1ckaoSeFGRfkscICG9JfLC/ZDneXsfMRKDPS9QrSaJxFC2m0Ecd+QFGUiLSyWykqvWu+FKJCWvcMB+wQVOmltt62QQNCVw0rzcLON6SiVwgmJ3LlCyl1QCJ81El+SmGBBOju8BHr+Y4C0OFQPmCPO2MsC8F9wt5s1WECJoesHdcZpZbyeIG0oCjnKTeyER5m4Lg8IacIIIvPcRHApSZNlA7vdyu8Vqvlkz3OsWceJyn3EecXZLpF6gAxnaUMpWtPQrLNChTf0W9ohSinzgy9NH1lEm96CJ0QQznmxU2w3o1EjmrV56Bdob8VaLHdXbiwvyjXZKUHbQzcxWDgmXezLvpPSKh0CdpRG50m+HnRXutWE0Kh2srXRwpwVgX9hsCLAtK6PY7sCGxmGCDTWfRrHdgSowfYAFLa+PYrsDLcvZgAlq2VFtt2Dv6VYv0te483KASmcXVBBkvDMzQJYTrL034L2Z3tLVtlo6OsrtHqTVnSKMjnK7Ba2tNY7LiwMzvQE5ez/0izrK7R4saieIZlIiMf3GPhvy3i5JIEarNjr/CfQTlUAM6nc9W3w0MDaqbQCe3SSWgS5CAjFabP0JUaTPKLf/A1BLAwQUAAAACAC7fJ9b1uZ/AJYAAACuAAAACQAAAHNoaXBzLnR4dEWMQQrCMBBF955lkNbWUm/gLUJMxzRoJzGTIG7bs3QhbgSXPU7oPQy48O/+e/C4N46F6UB7yyyCJZIaAUkbQuHsHT1QHE7ohT2LHwZ2iB04yZxBNko6qUx4AOeaM6RF8FFd/ldJD1cZSfWikyHnb9G4ASls0vhK0zNNnzQu6zyv7wWqpiq3BeTVTQFlC3ULx92h2MPmC1BLAwQUAAAACAC7fJ9bJiq2dQYBAAArAgAACQAAAHN0b3BzLnR4dJ1Pu07EMBDs+ZaVE+d50PEPdOgUmcRHDI5tOYYolOeOnvqqExJIPCqQQOJjrNx3XHx3oiWi2Z1Zze7stEaqglXQ+l7Kiu6RIM0BVbQt94gTcwBSwJ0U9HfvRnPgsiSGSVGYXlFQRFNhitbsZnuVYQ31a9DVlPKyJkwXF5LoiolL4PSWcn9QjTYLqZvdM0fnIZ5v3lfDx8vm89XZB7d8dPbJ2W+3/PHVrpy9d/YZYJoqwWiWzeI0ApyECEdRliYw2aQ2Rp0EQdd1qKZEG05EtaBa9+hKBZ6MSQIIAU5bRoIzed1Lz8YU0XxYr4e3r7/+m6ZKIoTzJEtzwPExSnEe4xwmm/w3xRZQSwMEFAAAAAgAu3yfW413d2xkAwAAMCYAAA4AAABzdG9wX3RpbWVzLnR4dK2azW7aQBSF930WI82dsQHzKlGEUHAaqym4xkTqFu+676abrKKqjdQfddFKiZqHcck2r1CMGdAMugZxjxQlwwV8P809nnMQKfI0G6bjYJTn6c3oelikb5NgnGSjvJjnSfNwVkzXr1n/nSXv5snkYlO9SkbjWfp6EmTpxZt5NizeZ6u356tnppeXzaPZ1ShLhuN0VgyLfHSTXCfjoL5sNk0nxaszpei8WtxX5Zeq/FUtHpZ3d8sfDy+PnxQp6ihjqKnQv79PWunutvz883b5+1ug+gOKBkrtFmdKnzfvef7zvSo/VovPVfm1Kh+rxVP9u7ytyg9VeR+oYPVDQUByClIDs26+XZytrtg8eYCiBqhR1hT6AEVzRZbCrDqvKeziaApnL4QU0UA3FHZx9EScvTAMRVi3C3XoTcSWrS56my3YLk7ThZAiHlBDYRen6SI8QOFNxKNA6UJIEW22YLs4TRcRR6GjjopU15/IpgzWhZACpIvuURSaoVifl5uJSPZCSNGzuuiJ9qJ3gMJX595EQjuRUHCPyCiIBlGzF3Zx2j3SP4qiZSKhnYhkL4QUsd2LWLQXMUMRqV5HdY3y7lRbBp8XQgrMeUHqAIWnTo8C5CNSCoyPEJf4erVt9fcSny1jdSGlAOmCS3wuhWYoQD4ipcD4CHGJz23XMhGEjwgpQD5CXOJz27VMBOEjUgqMjxCX+OK6Xaz8TwK2DD4vhBSg84JLfG47jgLlI0IKkI9wiS9WUd3O/yRgy2BdCClAuuASn0uhGQqUjwgpQD7CJT63XctEID4iowD5iOYSn9uuZSIIH5FSYHxEc4kvrmNuTH7is2XseSGlwJwXmkt8bjuOAuQjUgqMj2gu8cWk63bGn8imDNaFkAKkCy7xuRSaoQD5iJQC4yOaTXxOu5aJIHxESIHyETbxOe1aJgLxESEFyEfYxEdh3a6/d6c2ZfB5IaQAnRds4nPacRQoHxFSgHyETXwUr9rp/RO8KYN1IaTA6MKwic+h0AwFyEekFBgfMWzic9q1TAThI0IKkI8YNvE57VomgvARKQXGRwyb+HTYIdr7ZsKWseeFlAJ0XrCJz2nHUYB8REqB8RHDJD7Sijqk/W8mtuWdLozVhRHoQkhhbw21u0dO0QWT+Lx2HAVKF0IKxP/l/AdQSwMEFAAAAAgAu3yfWwCYXRxfBwAA/1EAABAAAAB0cmFuc2xhdGlvbnMudHh01ZxRb9NWFMff+RQRT0xyiO2kodnbhDYxaRLT2NuEIrdxG9PgVLYziT1MJKlGgW2txDoGo9BVhWqhLXSwtSsp/S5z0wQ1qF8BO45D7OSc3No5E31Jqyv7/OJ77v9/jo5aG9JYTk6r0lWZm1DkXMb5NSepkwVpUuYMTVL1nGQoeZXT5PG8lkkrmfaV30q5gnzKukodv8Y5P5y7ZZU7fXGqoGcVTYl8bt2uZiKfyZp2LXI+f5aLfGFkzp7mkokEz/MCz6cSiRHulG7kp3XO/nRiXJGiF7QpgzOLs2ZxwSzeNYt3zOIPZvFvs3jDLN0yy1Wz+Kj1uWcWK2bpNvcNL1w+2HxU29o42H5mlhfM0qpZrtiXlPbsz7J1uXXf016Y9YU/1SXr+0a+zGtG+7t+LWtXFVXKhYj7XTZ6wdo/rnN3Y3ejMftvbWO5sTd/cP1V/em90NGNrujVihP9TfF2fXs3XPT3CbhlFufsBFibzpAD8XLt8ePa81cBctA5M/2zEDSym4XO3X2zEC66YUVfbUfvlwXW6Fq+YMg61/qRLmg5e1uyhjGtfxyLZWVJM2wxTdg7c/bKdExWJ3OKno3JUbl1fKOGclWOdSX9aPehw629+KcxW2lsPeuDcJ8A5oxnFVXW5dj4EDg6OWcqjyCm8posqbGpwIRcXp30ucZ/1+/47e4r+9pgYb2ybt242rmxvnU/TFSd89/41+921J29YFGtrW7enW+W1pq3H3zf/G2lubdk/Xb4ZK05sxZ5u7B++MeDAYENTbHkZH+mrWRldGVSHWDHHIuf9Y3LYsdho+N2fOzoetbagV6DNPKR9g4J1v5aG2yWnprlP83yC7P0ytnjo+p9q7oKUT4eF5wVYf/1nsiLyc6y82U4gPfeNu3jZ+XOuby+tibU59aJscb/jbVPctf5tbidgx0R3v68PVxw91FHqx7HUjbQw45VvbDR8ap37Ojew94+4NZR7+xQ67CLA7LgbHfAw+4z3a5TR4jt8XpqbLdt2ye96+B3DjsJGPGwOMBL2IETYsInLnc5rIcRYjEPI8GyeBgJGFFrYgDPd4yOl1ZYNoRYTK0kWBa1koARtY5APHEkyo/wSf8xai+HVSshFlMrCZZFrSTg/mkVbV6SiScOK61ie38Jsf3SSorF0iq200oCRkz43ACe3x2OlVbYDQmxmAmTYFlMmATcP60ttY4y8QKqtXd/XdkQYvullRSLpdVVKwkYqa0pgDfCn4vyyTjvM313OWxtJcRitZUEy1JbScCwCQv8AJ7PHY6XVtANKbGICdNgGUyYBgyrVYCGQufsFnu0ZyjkLodUKyUWUSsNlkGtNGC4Exag8YeXJw4rre0iR4lFOmEaLEMnTANGTBgaf3gDB1Qr7IaEWMyESbAsJkwChjthARp/eAMHVCvYklJikU6YBsvQCdOAkdoKjT9SduAU7x9WusthayshFqutJFiW2koCRkwYGn94AwdMK+yGhFjMhEmwLCZMAkbUCo0/UvyIHdg/rHSXw6qVEIuplQTLolYSMNIJQ+MPL08cVlrdIkeIxTphEixLJ0wCRkwYGn94AwdUK+yGhFjMhEmwLCZMAoY7YREaf3gDB1Qr2JJSYpFOmAbL0AnTgOHaKkLjj5Q9vkoJ/vGHuxyytlJikdpKg2WorTRg2IRFaPzhDRwwraAbUmIRE6bBMpgwDRhRKzT+SAmiHTjuP0bt5bBqJcRiaiXBsqiVBAx3wiI0/vDyxGGl1S1yhFikE6bBMnTCNGDEhMHxhydwQLXCbkiIxUyYBMtiwiRgpBMGxx+ewAHVCrekhFisEybBsnTCJGCktoLjDyFhBx7tMX1nOWxtJcRitZUEy1JbScCICYPjD0/ggGmF3ZAQi5kwCZbFhEnAiFrB8YeQsgKLvS2asxxWrYRYTK0kWBa1koDhTjgOjj88PHFYaW0XOUos0gnTYBk6YRowbMJxcPzhCRxQraAbUmIRE6bBMpgwDRjuhOPg+MMTOKBawZaUEot0wjRYhk6YBgzX1jg4/hATUUHo+QNWdzlkbaXEIrWVBstQW2nAiAmD4w9P4IBphd2QEIuZMAmWxYRJwIhagfGHIPJCVBD9f8DaWQ6rVkIsplYSLItaScCIWoHxhy9wwLTCsiHEYmolwbKoNSR4QtLktGRY5LHWe0zGpTFF7eT2kjyeVzPR8zlJ1yMXp2U1ckmWDEWdjJz5JFPIGR/Z/y4STyT5y9i7TNKsb/mxbmV9LVNarK/fbNyo1H/ZrG2vH1Vnayur+zs7R9Wb6DO5idzf+dG6/83iwzdL8/WXM7Wd1f3dn6woB7Pz7Sgn8sH0rgdbnmlsLJ/8B7M0IB7e2Yw0H843Hyw1ZxbPNGc2m4vbJ+7o4XI6n1VymdYzCcnRD+GZns8NQU71RxvvT93JezCvnOoL907+g/WR068vD588by6+/EBPnyxn0oo6kedav00XxuwXu8laR1SDX6jImaWKWXpmlrZsemnZLK20C2b5Zve3Oliq1Kpz+9X79ZXXp94BUEsDBBQAAAAIALt8n1vu7gyQCAMAAEkkAAAJAAAAdHJpcHMudHh01ZjNbtNAFIX3PMtEmhk7P36WCkWOYxGrpo7sQMU2lhAg2CCxgAUViwq1lSioEq1ooO+CSZtdXwE7Y8e5M72kqoLSu2mS+szRfDp3JkeJoycjvxv0WeLHTwNv/nYUB8PF68B3+0nwaEd9SgZRPOruuI991g9i3xsF0U4h7YWRtz23GbjDucnuwPdDb+AGcdf1PD9Jgl7os16w7SddNwyjXb/Phu6zMHL7al0wTPI3D7a4eHj5bW96+uX658fp/v706/n05PvsxeHs9JhJLltccNHgliWUim3xfEU2PsrSgyw9ycbnatH15MNCqf4j/vy6uMlAvVyeHWfpu2z8OUsPs3SSjS+Kv+lelr7K0iOmLK7e/8h3pRbMPr0uHBln5cPfz9+WjpwJ9i+Oq4M3s8lLZm76TvRyBb1SYvRKv4JeaRW9WlDRC1Y+zOnVk/9Kbxebt6Vd01sIfaXUstcMaGVv0tsr6LXsNQNi2ctmgzd5q6ZvYvSlUs8eGhDL3qBv3Yperp1e3gv69gp6ffKhAfXJ79yKHsv+7vRyA/RN3m7wlsVregehr5TaudcMaJ17g17wFfTa5GsGtCa/XXxhdZbajsC6XqXUstcMaGVv0mNdD9LLtdNv4s436bGuB5VY9tQnH+t6UIllT+vOd4rNO7xuugLrepVSO/eaAa1zb9JjXQ8qMXpak+/wZrH5uu0IrOtVSiN7YEAte50e63qQXq6dfhN3vkmPdT2oxLInPvkS63pQiWVP7c7Pi6oj6m88iXW9Smmce2BA7dzr9FjXg0qMntjkC1ls3qrpsa5XKfXsoQGx7A16rOtBerl2+o3c+QY92vWAEsue+uSjXQ8oseyJ3fnCLjbfqenRrlcqjXMPDKide50e7XpAidFTm3wn37xcmny065VKI3tgQC17jd5Cux6gl2un38ydr9OjXQ8oseyJT76Fdj2gxLIndudLuyHE0i/aFtr1SqV+7qEBsXNv0KNdDygxelKTLyQXDSGXftW0kK63UMLsdQNS2d9Aj3Q9TYnR36fs/wJQSwECFAAUAAAACAC7fJ9b8kFYS7EAAADhAAAACgAAAAAAAAAAAAAAtoEAAAAAYWdlbmN5LnR4dFBLAQIUABQAAAAIALt8n1tA1Rmy7AAAAPwCAAAMAAAAAAAAAAAAAAC2gdkAAABjYWxlbmRhci50eHRQSwECFAAUAAAACAC7fJ9bYqQeICEAAAAfAAAAEgAAAAAAAAAAAAAAtoHvAQAAY2FsZW5kYXJfZGF0ZXMudHh0UEsBAhQAFAAAAAgAu3yfW61mmufzAAAA7gEAABMAAAAAAAAAAAAAALaBQAIAAGZhcmVfYXR0cmlidXRlcy50eHRQSwECFAAUAAAACAC7fJ9bWf3zH8QAAABCBAAADgAAAAAAAAAAAAAAtoFkAwAAZmFyZV9ydWxlcy50eHRQSwECFAAUAAAACAC7fJ9bgSLkfbAAAADqAAAADQAAAAAAAAAAAAAAtoFUBAAAZmVlZF9pbmZvLnR4dFBLAQIUABQAAAAIALt8n1taCU0LfAAAAKYAAAALAAAAAAAAAAAAAAC2gS8FAABwYXlsb2FkLnR4dFBLAQIUABQAAAAIALt8n1ugcmw8BQIAAO4UAAAbAAAAAAAAAAAAAAC2gdQFAABwYXlsb2FkX2ZhcmVfYXR0cmlidXRlcy50eHRQSwECFAAUAAAACAC7fJ9bUhtvID0BAACsEgAAFgAAAAAAAAAAAAAAtoESCAAAcGF5bG9hZF9mYXJlX3J1bGVzLnR4dFBLAQIUABQAAAAIALt8n1s4mxaMqQAAAPIAAAAKAAAAAAAAAAAAAAC2gYMJAAByb3V0ZXMudHh0UEsBAhQAFAAAAAgAu3yfW/M+oBqPAwAAlw0AAAoAAAAAAAAAAAAAALaBVAoAAHNoYXBlcy50eHRQSwECFAAUAAAACAC7fJ9b1uZ/AJYAAACuAAAACQAAAAAAAAAAAAAAtoELDgAAc2hpcHMudHh0UEsBAhQAFAAAAAgAu3yfWyYqtnUGAQAAKwIAAAkAAAAAAAAAAAAAALaByA4AAHN0b3BzLnR4dFBLAQIUABQAAAAIALt8n1uNd3dsZAMAADAmAAAOAAAAAAAAAAAAAAC2gfUPAABzdG9wX3RpbWVzLnR4dFBLAQIUABQAAAAIALt8n1sAmF0cXwcAAP9RAAAQAAAAAAAAAAAAAAC2gYUTAAB0cmFuc2xhdGlvbnMudHh0UEsBAhQAFAAAAAgAu3yfW+7uDJAIAwAASSQAAAkAAAAAAAAAAAAAALaBEhsAAHRyaXBzLnR4dFBLBQYAAAAAEAAQAL8DAABBHgAAAAA=",
+    "sourceTimestamp": "2025-12-31T06:50:57.000Z",
+    "retrievedAt": "2026-10-05T05:39:38.516Z",
+    "feedInfo": [
+      {
+        "feed_publisher_name": "オクシリアイランドフェリー株式会社",
+        "feed_publisher_url": "https://heartlandferry.jp/",
+        "feed_lang": "ja",
+        "feed_start_date": "20260101",
+        "feed_end_date": "20261231",
+        "feed_version": "2.0",
+        "feed_contact_email": "",
+        "feed_contact_url": ""
+      }
+    ],
+    "tables": {
+      "agency": [
+        {
+          "agency_id": "6440001009445",
+          "agency_name": "オクシリアイランドフェリー株式会社",
+          "agency_url": "https://heartlandferry.jp/",
+          "agency_timezone": "Asia/Tokyo",
+          "agency_lang": "ja",
+          "agency_phone": "01397-2-3131",
+          "agency_fare_url": "",
+          "agency_email": ""
+        }
+      ],
+      "routes": [
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "agency_id": "6440001009445",
+          "route_short_name": "",
+          "route_long_name": "江差～奥尻島航路",
+          "route_desc": "",
+          "route_type": "4",
+          "route_url": "https://heartlandferry.jp/timetable/time3/",
+          "route_color": "0000FF",
+          "route_text_color": "FFFFFF"
+        }
+      ],
+      "stops": [
+        {
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_code": "",
+          "stop_name": "江差港フェリーターミナル",
+          "stop_desc": "",
+          "stop_lat": "41.868352",
+          "stop_lon": "140.122654",
+          "zone_id": "[01]江差港フェリーターミナル",
+          "stop_url": "http://www.heartlandferry.jp/landing/",
+          "location_type": "0",
+          "parent_station": "",
+          "stop_timezone": "Asia/Tokyo",
+          "wheelchair_boarding": "0",
+          "level_id": "",
+          "platform_code": ""
+        },
+        {
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_code": "",
+          "stop_name": "奥尻港フェリーターミナル",
+          "stop_desc": "",
+          "stop_lat": "42.174657",
+          "stop_lon": "139.517317",
+          "zone_id": "[02]奥尻港フェリーターミナル",
+          "stop_url": "http://www.heartlandferry.jp/landing/",
+          "location_type": "0",
+          "parent_station": "",
+          "stop_timezone": "Asia/Tokyo",
+          "wheelchair_boarding": "0",
+          "level_id": "",
+          "platform_code": ""
+        }
+      ],
+      "trips": [
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260101-0331江差",
+          "trip_id": "[001]カランセ奥尻：0101-0331奥尻1便20260101-0331江差",
+          "trip_headsign": "江差港フェリーターミナル",
+          "trip_short_name": "奥尻発～江差行1便",
+          "direction_id": "0",
+          "block_id": "",
+          "shape_id": "奥尻→江差",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260101-0331江差",
+          "trip_id": "[002]カランセ奥尻：0101-0331江差1便20260101-0331江差",
+          "trip_headsign": "奥尻港フェリーターミナル",
+          "trip_short_name": "江差発～奥尻行1便",
+          "direction_id": "1",
+          "block_id": "",
+          "shape_id": "江差→奥尻",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260401-0424江差",
+          "trip_id": "[003]カランセ奥尻：0401-0424奥尻1便20260401-0424江差",
+          "trip_headsign": "江差港フェリーターミナル",
+          "trip_short_name": "奥尻発～江差行1便",
+          "direction_id": "0",
+          "block_id": "",
+          "shape_id": "奥尻→江差",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260401-0424江差",
+          "trip_id": "[004]カランセ奥尻：0401-0424江差1便20260401-0424江差",
+          "trip_headsign": "奥尻港フェリーターミナル",
+          "trip_short_name": "江差発～奥尻行1便",
+          "direction_id": "1",
+          "block_id": "",
+          "shape_id": "江差→奥尻",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260425-0506江差",
+          "trip_id": "[005]カランセ奥尻：0425-0506奥尻1便20260425-0506江差",
+          "trip_headsign": "江差港フェリーターミナル",
+          "trip_short_name": "奥尻発～江差行1便",
+          "direction_id": "0",
+          "block_id": "",
+          "shape_id": "奥尻→江差",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260425-0506江差",
+          "trip_id": "[006]カランセ奥尻：0425-0506奥尻2便20260425-0506江差",
+          "trip_headsign": "江差港フェリーターミナル",
+          "trip_short_name": "奥尻発～江差行2便",
+          "direction_id": "0",
+          "block_id": "",
+          "shape_id": "奥尻→江差",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260425-0506江差",
+          "trip_id": "[007]カランセ奥尻：0425-0506江差1便20260425-0506江差",
+          "trip_headsign": "奥尻港フェリーターミナル",
+          "trip_short_name": "江差発～奥尻行1便",
+          "direction_id": "1",
+          "block_id": "",
+          "shape_id": "江差→奥尻",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260425-0506江差",
+          "trip_id": "[008]カランセ奥尻：0425-0506江差2便20260425-0506江差",
+          "trip_headsign": "奥尻港フェリーターミナル",
+          "trip_short_name": "江差発～奥尻行2便",
+          "direction_id": "1",
+          "block_id": "",
+          "shape_id": "江差→奥尻",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260507-0630江差",
+          "trip_id": "[009]カランセ奥尻：0507-0630奥尻1便20260507-0630江差",
+          "trip_headsign": "江差港フェリーターミナル",
+          "trip_short_name": "奥尻発～江差行1便",
+          "direction_id": "0",
+          "block_id": "",
+          "shape_id": "奥尻→江差",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260507-0630江差",
+          "trip_id": "[010]カランセ奥尻：0507-0630江差1便20260507-0630江差",
+          "trip_headsign": "奥尻港フェリーターミナル",
+          "trip_short_name": "江差発～奥尻行1便",
+          "direction_id": "1",
+          "block_id": "",
+          "shape_id": "江差→奥尻",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260701-0831江差",
+          "trip_id": "[011]カランセ奥尻：0701-0831奥尻1便20260701-0831江差",
+          "trip_headsign": "江差港フェリーターミナル",
+          "trip_short_name": "奥尻発～江差行1便",
+          "direction_id": "0",
+          "block_id": "",
+          "shape_id": "奥尻→江差",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260701-0831江差",
+          "trip_id": "[012]カランセ奥尻：0701-0831奥尻2便20260701-0831江差",
+          "trip_headsign": "江差港フェリーターミナル",
+          "trip_short_name": "奥尻発～江差行2便",
+          "direction_id": "0",
+          "block_id": "",
+          "shape_id": "奥尻→江差",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260701-0831江差",
+          "trip_id": "[013]カランセ奥尻：0701-0831江差1便20260701-0831江差",
+          "trip_headsign": "奥尻港フェリーターミナル",
+          "trip_short_name": "江差発～奥尻行1便",
+          "direction_id": "1",
+          "block_id": "",
+          "shape_id": "江差→奥尻",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260701-0831江差",
+          "trip_id": "[014]カランセ奥尻：0701-0831江差2便20260701-0831江差",
+          "trip_headsign": "奥尻港フェリーターミナル",
+          "trip_short_name": "江差発～奥尻行2便",
+          "direction_id": "1",
+          "block_id": "",
+          "shape_id": "江差→奥尻",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260901-0904江差",
+          "trip_id": "[015]カランセ奥尻：0901-0904奥尻1便20260901-0904江差",
+          "trip_headsign": "江差港フェリーターミナル",
+          "trip_short_name": "奥尻発～江差行1便",
+          "direction_id": "0",
+          "block_id": "",
+          "shape_id": "奥尻→江差",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260901-0904江差",
+          "trip_id": "[016]カランセ奥尻：0901-0904江差1便20260901-0904江差",
+          "trip_headsign": "奥尻港フェリーターミナル",
+          "trip_short_name": "江差発～奥尻行1便",
+          "direction_id": "1",
+          "block_id": "",
+          "shape_id": "江差→奥尻",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260905-0906江差",
+          "trip_id": "[017]カランセ奥尻：0905-0906奥尻1便20260905-0906江差",
+          "trip_headsign": "江差港フェリーターミナル",
+          "trip_short_name": "奥尻発～江差行1便",
+          "direction_id": "0",
+          "block_id": "",
+          "shape_id": "奥尻→江差",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260905-0906江差",
+          "trip_id": "[018]カランセ奥尻：0905-0906奥尻2便20260905-0906江差",
+          "trip_headsign": "江差港フェリーターミナル",
+          "trip_short_name": "奥尻発～江差行2便",
+          "direction_id": "0",
+          "block_id": "",
+          "shape_id": "奥尻→江差",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260905-0906江差",
+          "trip_id": "[019]カランセ奥尻：0905-0906江差1便20260905-0906江差",
+          "trip_headsign": "奥尻港フェリーターミナル",
+          "trip_short_name": "江差発～奥尻行1便",
+          "direction_id": "1",
+          "block_id": "",
+          "shape_id": "江差→奥尻",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260905-0906江差",
+          "trip_id": "[020]カランセ奥尻：0905-0906江差2便20260905-0906江差",
+          "trip_headsign": "奥尻港フェリーターミナル",
+          "trip_short_name": "江差発～奥尻行2便",
+          "direction_id": "1",
+          "block_id": "",
+          "shape_id": "江差→奥尻",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260907-0911江差",
+          "trip_id": "[021]カランセ奥尻：0907-0911奥尻1便20260907-0911江差",
+          "trip_headsign": "江差港フェリーターミナル",
+          "trip_short_name": "奥尻発～江差行1便",
+          "direction_id": "0",
+          "block_id": "",
+          "shape_id": "奥尻→江差",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260907-0911江差",
+          "trip_id": "[022]カランセ奥尻：0907-0911江差1便20260907-0911江差",
+          "trip_headsign": "奥尻港フェリーターミナル",
+          "trip_short_name": "江差発～奥尻行1便",
+          "direction_id": "1",
+          "block_id": "",
+          "shape_id": "江差→奥尻",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260912-0913江差",
+          "trip_id": "[023]カランセ奥尻：0912-0913奥尻1便20260912-0913江差",
+          "trip_headsign": "江差港フェリーターミナル",
+          "trip_short_name": "奥尻発～江差行1便",
+          "direction_id": "0",
+          "block_id": "",
+          "shape_id": "奥尻→江差",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260912-0913江差",
+          "trip_id": "[024]カランセ奥尻：0912-0913奥尻2便20260912-0913江差",
+          "trip_headsign": "江差港フェリーターミナル",
+          "trip_short_name": "奥尻発～江差行2便",
+          "direction_id": "0",
+          "block_id": "",
+          "shape_id": "奥尻→江差",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260912-0913江差",
+          "trip_id": "[025]カランセ奥尻：0912-0913江差1便20260912-0913江差",
+          "trip_headsign": "奥尻港フェリーターミナル",
+          "trip_short_name": "江差発～奥尻行1便",
+          "direction_id": "1",
+          "block_id": "",
+          "shape_id": "江差→奥尻",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260912-0913江差",
+          "trip_id": "[026]カランセ奥尻：0912-0913江差2便20260912-0913江差",
+          "trip_headsign": "奥尻港フェリーターミナル",
+          "trip_short_name": "江差発～奥尻行2便",
+          "direction_id": "1",
+          "block_id": "",
+          "shape_id": "江差→奥尻",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260914-0918江差",
+          "trip_id": "[027]カランセ奥尻：0914-0918奥尻1便20260914-0918江差",
+          "trip_headsign": "江差港フェリーターミナル",
+          "trip_short_name": "奥尻発～江差行1便",
+          "direction_id": "0",
+          "block_id": "",
+          "shape_id": "奥尻→江差",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260914-0918江差",
+          "trip_id": "[028]カランセ奥尻：0914-0918江差1便20260914-0918江差",
+          "trip_headsign": "奥尻港フェリーターミナル",
+          "trip_short_name": "江差発～奥尻行1便",
+          "direction_id": "1",
+          "block_id": "",
+          "shape_id": "江差→奥尻",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260919-0923江差",
+          "trip_id": "[029]カランセ奥尻：0919-0923奥尻1便20260919-0923江差",
+          "trip_headsign": "江差港フェリーターミナル",
+          "trip_short_name": "奥尻発～江差行1便",
+          "direction_id": "0",
+          "block_id": "",
+          "shape_id": "奥尻→江差",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260919-0923江差",
+          "trip_id": "[030]カランセ奥尻：0919-0923奥尻2便20260919-0923江差",
+          "trip_headsign": "江差港フェリーターミナル",
+          "trip_short_name": "奥尻発～江差行2便",
+          "direction_id": "0",
+          "block_id": "",
+          "shape_id": "奥尻→江差",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260919-0923江差",
+          "trip_id": "[031]カランセ奥尻：0919-0923江差1便20260919-0923江差",
+          "trip_headsign": "奥尻港フェリーターミナル",
+          "trip_short_name": "江差発～奥尻行1便",
+          "direction_id": "1",
+          "block_id": "",
+          "shape_id": "江差→奥尻",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260919-0923江差",
+          "trip_id": "[032]カランセ奥尻：0919-0923江差2便20260919-0923江差",
+          "trip_headsign": "奥尻港フェリーターミナル",
+          "trip_short_name": "江差発～奥尻行2便",
+          "direction_id": "1",
+          "block_id": "",
+          "shape_id": "江差→奥尻",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260924-1130江差",
+          "trip_id": "[033]カランセ奥尻：0924-1130奥尻1便20260924-1130江差",
+          "trip_headsign": "江差港フェリーターミナル",
+          "trip_short_name": "奥尻発～江差行1便",
+          "direction_id": "0",
+          "block_id": "",
+          "shape_id": "奥尻→江差",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20260924-1130江差",
+          "trip_id": "[034]カランセ奥尻：0924-1130江差1便20260924-1130江差",
+          "trip_headsign": "奥尻港フェリーターミナル",
+          "trip_short_name": "江差発～奥尻行1便",
+          "direction_id": "1",
+          "block_id": "",
+          "shape_id": "江差→奥尻",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20261201-1231江差",
+          "trip_id": "[035]カランセ奥尻：1201-1231奥尻1便20261201-1231江差",
+          "trip_headsign": "江差港フェリーターミナル",
+          "trip_short_name": "奥尻発～江差行1便",
+          "direction_id": "0",
+          "block_id": "",
+          "shape_id": "奥尻→江差",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        },
+        {
+          "route_id": "[01]江差～奥尻島航路",
+          "service_id": "20261201-1231江差",
+          "trip_id": "[036]カランセ奥尻：1201-1231江差1便20261201-1231江差",
+          "trip_headsign": "奥尻港フェリーターミナル",
+          "trip_short_name": "江差発～奥尻行1便",
+          "direction_id": "1",
+          "block_id": "",
+          "shape_id": "江差→奥尻",
+          "wheelchair_accessible": "0",
+          "bikes_allowed": "1",
+          "payload_id": "[01]江差～奥尻島航路積載",
+          "ships_id": "カランセ奥尻"
+        }
+      ],
+      "stop_times": [
+        {
+          "trip_id": "[001]カランセ奥尻：0101-0331奥尻1便20260101-0331江差",
+          "arrival_time": "08:15:00",
+          "departure_time": "08:15:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[001]カランセ奥尻：0101-0331奥尻1便20260101-0331江差",
+          "arrival_time": "10:35:00",
+          "departure_time": "10:35:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[002]カランセ奥尻：0101-0331江差1便20260101-0331江差",
+          "arrival_time": "13:00:00",
+          "departure_time": "13:00:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[002]カランセ奥尻：0101-0331江差1便20260101-0331江差",
+          "arrival_time": "15:20:00",
+          "departure_time": "15:20:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[003]カランセ奥尻：0401-0424奥尻1便20260401-0424江差",
+          "arrival_time": "07:00:00",
+          "departure_time": "07:00:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[003]カランセ奥尻：0401-0424奥尻1便20260401-0424江差",
+          "arrival_time": "09:10:00",
+          "departure_time": "09:10:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[004]カランセ奥尻：0401-0424江差1便20260401-0424江差",
+          "arrival_time": "13:00:00",
+          "departure_time": "13:00:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[004]カランセ奥尻：0401-0424江差1便20260401-0424江差",
+          "arrival_time": "15:10:00",
+          "departure_time": "15:10:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[005]カランセ奥尻：0425-0506奥尻1便20260425-0506江差",
+          "arrival_time": "07:00:00",
+          "departure_time": "07:00:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[005]カランセ奥尻：0425-0506奥尻1便20260425-0506江差",
+          "arrival_time": "09:10:00",
+          "departure_time": "09:10:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[006]カランセ奥尻：0425-0506奥尻2便20260425-0506江差",
+          "arrival_time": "15:00:00",
+          "departure_time": "15:00:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[006]カランセ奥尻：0425-0506奥尻2便20260425-0506江差",
+          "arrival_time": "17:10:00",
+          "departure_time": "17:10:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[007]カランセ奥尻：0425-0506江差1便20260425-0506江差",
+          "arrival_time": "09:40:00",
+          "departure_time": "09:40:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[007]カランセ奥尻：0425-0506江差1便20260425-0506江差",
+          "arrival_time": "11:50:00",
+          "departure_time": "11:50:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[008]カランセ奥尻：0425-0506江差2便20260425-0506江差",
+          "arrival_time": "17:40:00",
+          "departure_time": "17:40:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[008]カランセ奥尻：0425-0506江差2便20260425-0506江差",
+          "arrival_time": "19:50:00",
+          "departure_time": "19:50:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[009]カランセ奥尻：0507-0630奥尻1便20260507-0630江差",
+          "arrival_time": "07:00:00",
+          "departure_time": "07:00:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[009]カランセ奥尻：0507-0630奥尻1便20260507-0630江差",
+          "arrival_time": "09:10:00",
+          "departure_time": "09:10:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[010]カランセ奥尻：0507-0630江差1便20260507-0630江差",
+          "arrival_time": "13:00:00",
+          "departure_time": "13:00:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[010]カランセ奥尻：0507-0630江差1便20260507-0630江差",
+          "arrival_time": "15:10:00",
+          "departure_time": "15:10:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[011]カランセ奥尻：0701-0831奥尻1便20260701-0831江差",
+          "arrival_time": "07:00:00",
+          "departure_time": "07:00:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[011]カランセ奥尻：0701-0831奥尻1便20260701-0831江差",
+          "arrival_time": "09:10:00",
+          "departure_time": "09:10:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[012]カランセ奥尻：0701-0831奥尻2便20260701-0831江差",
+          "arrival_time": "15:00:00",
+          "departure_time": "15:00:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[012]カランセ奥尻：0701-0831奥尻2便20260701-0831江差",
+          "arrival_time": "17:10:00",
+          "departure_time": "17:10:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[013]カランセ奥尻：0701-0831江差1便20260701-0831江差",
+          "arrival_time": "09:40:00",
+          "departure_time": "09:40:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[013]カランセ奥尻：0701-0831江差1便20260701-0831江差",
+          "arrival_time": "11:50:00",
+          "departure_time": "11:50:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[014]カランセ奥尻：0701-0831江差2便20260701-0831江差",
+          "arrival_time": "17:40:00",
+          "departure_time": "17:40:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[014]カランセ奥尻：0701-0831江差2便20260701-0831江差",
+          "arrival_time": "19:50:00",
+          "departure_time": "19:50:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[015]カランセ奥尻：0901-0904奥尻1便20260901-0904江差",
+          "arrival_time": "07:00:00",
+          "departure_time": "07:00:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[015]カランセ奥尻：0901-0904奥尻1便20260901-0904江差",
+          "arrival_time": "09:10:00",
+          "departure_time": "09:10:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[016]カランセ奥尻：0901-0904江差1便20260901-0904江差",
+          "arrival_time": "13:00:00",
+          "departure_time": "13:00:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[016]カランセ奥尻：0901-0904江差1便20260901-0904江差",
+          "arrival_time": "15:10:00",
+          "departure_time": "15:10:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[017]カランセ奥尻：0905-0906奥尻1便20260905-0906江差",
+          "arrival_time": "07:00:00",
+          "departure_time": "07:00:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[017]カランセ奥尻：0905-0906奥尻1便20260905-0906江差",
+          "arrival_time": "09:10:00",
+          "departure_time": "09:10:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[018]カランセ奥尻：0905-0906奥尻2便20260905-0906江差",
+          "arrival_time": "15:00:00",
+          "departure_time": "15:00:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[018]カランセ奥尻：0905-0906奥尻2便20260905-0906江差",
+          "arrival_time": "17:10:00",
+          "departure_time": "17:10:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[019]カランセ奥尻：0905-0906江差1便20260905-0906江差",
+          "arrival_time": "09:40:00",
+          "departure_time": "09:40:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[019]カランセ奥尻：0905-0906江差1便20260905-0906江差",
+          "arrival_time": "11:50:00",
+          "departure_time": "11:50:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[020]カランセ奥尻：0905-0906江差2便20260905-0906江差",
+          "arrival_time": "17:40:00",
+          "departure_time": "17:40:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[020]カランセ奥尻：0905-0906江差2便20260905-0906江差",
+          "arrival_time": "19:50:00",
+          "departure_time": "19:50:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[021]カランセ奥尻：0907-0911奥尻1便20260907-0911江差",
+          "arrival_time": "07:00:00",
+          "departure_time": "07:00:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[021]カランセ奥尻：0907-0911奥尻1便20260907-0911江差",
+          "arrival_time": "09:10:00",
+          "departure_time": "09:10:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[022]カランセ奥尻：0907-0911江差1便20260907-0911江差",
+          "arrival_time": "13:00:00",
+          "departure_time": "13:00:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[022]カランセ奥尻：0907-0911江差1便20260907-0911江差",
+          "arrival_time": "15:10:00",
+          "departure_time": "15:10:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[023]カランセ奥尻：0912-0913奥尻1便20260912-0913江差",
+          "arrival_time": "07:00:00",
+          "departure_time": "07:00:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[023]カランセ奥尻：0912-0913奥尻1便20260912-0913江差",
+          "arrival_time": "09:10:00",
+          "departure_time": "09:10:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[024]カランセ奥尻：0912-0913奥尻2便20260912-0913江差",
+          "arrival_time": "15:00:00",
+          "departure_time": "15:00:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[024]カランセ奥尻：0912-0913奥尻2便20260912-0913江差",
+          "arrival_time": "17:10:00",
+          "departure_time": "17:10:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[025]カランセ奥尻：0912-0913江差1便20260912-0913江差",
+          "arrival_time": "09:40:00",
+          "departure_time": "09:40:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[025]カランセ奥尻：0912-0913江差1便20260912-0913江差",
+          "arrival_time": "11:50:00",
+          "departure_time": "11:50:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[026]カランセ奥尻：0912-0913江差2便20260912-0913江差",
+          "arrival_time": "17:40:00",
+          "departure_time": "17:40:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[026]カランセ奥尻：0912-0913江差2便20260912-0913江差",
+          "arrival_time": "19:50:00",
+          "departure_time": "19:50:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[027]カランセ奥尻：0914-0918奥尻1便20260914-0918江差",
+          "arrival_time": "07:00:00",
+          "departure_time": "07:00:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[027]カランセ奥尻：0914-0918奥尻1便20260914-0918江差",
+          "arrival_time": "09:10:00",
+          "departure_time": "09:10:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[028]カランセ奥尻：0914-0918江差1便20260914-0918江差",
+          "arrival_time": "13:00:00",
+          "departure_time": "13:00:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[028]カランセ奥尻：0914-0918江差1便20260914-0918江差",
+          "arrival_time": "15:10:00",
+          "departure_time": "15:10:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[029]カランセ奥尻：0919-0923奥尻1便20260919-0923江差",
+          "arrival_time": "07:00:00",
+          "departure_time": "07:00:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[029]カランセ奥尻：0919-0923奥尻1便20260919-0923江差",
+          "arrival_time": "09:10:00",
+          "departure_time": "09:10:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[030]カランセ奥尻：0919-0923奥尻2便20260919-0923江差",
+          "arrival_time": "15:00:00",
+          "departure_time": "15:00:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[030]カランセ奥尻：0919-0923奥尻2便20260919-0923江差",
+          "arrival_time": "17:10:00",
+          "departure_time": "17:10:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[031]カランセ奥尻：0919-0923江差1便20260919-0923江差",
+          "arrival_time": "09:40:00",
+          "departure_time": "09:40:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[031]カランセ奥尻：0919-0923江差1便20260919-0923江差",
+          "arrival_time": "11:50:00",
+          "departure_time": "11:50:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[032]カランセ奥尻：0919-0923江差2便20260919-0923江差",
+          "arrival_time": "17:40:00",
+          "departure_time": "17:40:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[032]カランセ奥尻：0919-0923江差2便20260919-0923江差",
+          "arrival_time": "19:50:00",
+          "departure_time": "19:50:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[033]カランセ奥尻：0924-1130奥尻1便20260924-1130江差",
+          "arrival_time": "07:00:00",
+          "departure_time": "07:00:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[033]カランセ奥尻：0924-1130奥尻1便20260924-1130江差",
+          "arrival_time": "09:10:00",
+          "departure_time": "09:10:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[034]カランセ奥尻：0924-1130江差1便20260924-1130江差",
+          "arrival_time": "13:00:00",
+          "departure_time": "13:00:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[034]カランセ奥尻：0924-1130江差1便20260924-1130江差",
+          "arrival_time": "15:10:00",
+          "departure_time": "15:10:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[035]カランセ奥尻：1201-1231奥尻1便20261201-1231江差",
+          "arrival_time": "07:30:00",
+          "departure_time": "07:30:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[035]カランセ奥尻：1201-1231奥尻1便20261201-1231江差",
+          "arrival_time": "09:50:00",
+          "departure_time": "09:50:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[036]カランセ奥尻：1201-1231江差1便20261201-1231江差",
+          "arrival_time": "13:00:00",
+          "departure_time": "13:00:00",
+          "stop_id": "[01]江差港フェリーターミナル",
+          "stop_sequence": "0",
+          "stop_headsign": "",
+          "pickup_type": "0",
+          "drop_off_type": "1",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        },
+        {
+          "trip_id": "[036]カランセ奥尻：1201-1231江差1便20261201-1231江差",
+          "arrival_time": "15:20:00",
+          "departure_time": "15:20:00",
+          "stop_id": "[02]奥尻港フェリーターミナル",
+          "stop_sequence": "1",
+          "stop_headsign": "",
+          "pickup_type": "1",
+          "drop_off_type": "0",
+          "shape_dist_traveled": "",
+          "timepoint": "1"
+        }
+      ],
+      "calendar": [
+        {
+          "service_id": "20260101-0331江差",
+          "monday": "1",
+          "tuesday": "1",
+          "wednesday": "1",
+          "thursday": "1",
+          "friday": "1",
+          "saturday": "1",
+          "sunday": "1",
+          "start_date": "20260101",
+          "end_date": "20260331"
+        },
+        {
+          "service_id": "20260401-0424江差",
+          "monday": "1",
+          "tuesday": "1",
+          "wednesday": "1",
+          "thursday": "1",
+          "friday": "1",
+          "saturday": "1",
+          "sunday": "1",
+          "start_date": "20260401",
+          "end_date": "20260424"
+        },
+        {
+          "service_id": "20260425-0506江差",
+          "monday": "1",
+          "tuesday": "1",
+          "wednesday": "1",
+          "thursday": "1",
+          "friday": "1",
+          "saturday": "1",
+          "sunday": "1",
+          "start_date": "20260425",
+          "end_date": "20260506"
+        },
+        {
+          "service_id": "20260507-0630江差",
+          "monday": "1",
+          "tuesday": "1",
+          "wednesday": "1",
+          "thursday": "1",
+          "friday": "1",
+          "saturday": "1",
+          "sunday": "1",
+          "start_date": "20260507",
+          "end_date": "20260630"
+        },
+        {
+          "service_id": "20260701-0831江差",
+          "monday": "1",
+          "tuesday": "1",
+          "wednesday": "1",
+          "thursday": "1",
+          "friday": "1",
+          "saturday": "1",
+          "sunday": "1",
+          "start_date": "20260701",
+          "end_date": "20260831"
+        },
+        {
+          "service_id": "20260901-0904江差",
+          "monday": "1",
+          "tuesday": "1",
+          "wednesday": "1",
+          "thursday": "1",
+          "friday": "1",
+          "saturday": "1",
+          "sunday": "1",
+          "start_date": "20260901",
+          "end_date": "20260904"
+        },
+        {
+          "service_id": "20260905-0906江差",
+          "monday": "1",
+          "tuesday": "1",
+          "wednesday": "1",
+          "thursday": "1",
+          "friday": "1",
+          "saturday": "1",
+          "sunday": "1",
+          "start_date": "20260905",
+          "end_date": "20260906"
+        },
+        {
+          "service_id": "20260907-0911江差",
+          "monday": "1",
+          "tuesday": "1",
+          "wednesday": "1",
+          "thursday": "1",
+          "friday": "1",
+          "saturday": "1",
+          "sunday": "1",
+          "start_date": "20260907",
+          "end_date": "20260911"
+        },
+        {
+          "service_id": "20260912-0913江差",
+          "monday": "1",
+          "tuesday": "1",
+          "wednesday": "1",
+          "thursday": "1",
+          "friday": "1",
+          "saturday": "1",
+          "sunday": "1",
+          "start_date": "20260912",
+          "end_date": "20260913"
+        },
+        {
+          "service_id": "20260914-0918江差",
+          "monday": "1",
+          "tuesday": "1",
+          "wednesday": "1",
+          "thursday": "1",
+          "friday": "1",
+          "saturday": "1",
+          "sunday": "1",
+          "start_date": "20260914",
+          "end_date": "20260918"
+        },
+        {
+          "service_id": "20260919-0923江差",
+          "monday": "1",
+          "tuesday": "1",
+          "wednesday": "1",
+          "thursday": "1",
+          "friday": "1",
+          "saturday": "1",
+          "sunday": "1",
+          "start_date": "20260919",
+          "end_date": "20260923"
+        },
+        {
+          "service_id": "20260924-1130江差",
+          "monday": "1",
+          "tuesday": "1",
+          "wednesday": "1",
+          "thursday": "1",
+          "friday": "1",
+          "saturday": "1",
+          "sunday": "1",
+          "start_date": "20260924",
+          "end_date": "20261130"
+        },
+        {
+          "service_id": "20261201-1231江差",
+          "monday": "1",
+          "tuesday": "1",
+          "wednesday": "1",
+          "thursday": "1",
+          "friday": "1",
+          "saturday": "1",
+          "sunday": "1",
+          "start_date": "20261201",
+          "end_date": "20261231"
+        }
+      ],
+      "calendar_dates": [],
+      "feed_info": [
+        {
+          "feed_publisher_name": "オクシリアイランドフェリー株式会社",
+          "feed_publisher_url": "https://heartlandferry.jp/",
+          "feed_lang": "ja",
+          "feed_start_date": "20260101",
+          "feed_end_date": "20261231",
+          "feed_version": "2.0",
+          "feed_contact_email": "",
+          "feed_contact_url": ""
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "mode": "railway",
+      "provider": "odpt.Operator:Tobu",
+      "routeId": "odpt.Railway:Tobu.Isesaki",
+      "tripId": "odpt.TrainTimetable:Tobu.Isesaki.322E.Weekday",
+      "origin": "伊勢崎",
+      "destination": "新伊勢崎",
+      "departure": "08:09",
+      "arrival": "08:12",
+      "serviceDate": "2026-10-05",
+      "sourceTimestamp": "2026-07-03T14:00:00+09:00",
+      "retrievedAt": "2026-10-05T05:39:35.158Z",
+      "source": "ODPT",
+      "calendarValidated": null,
+      "originId": "odpt.Station:Tobu.Isesaki.Isesaki",
+      "destinationId": "odpt.Station:Tobu.Isesaki.ShinIsesaki",
+      "id": "J001",
+      "classification": "STATIC_SCHEDULE",
+      "engine": {
+        "status": "no_routes",
+        "returnedRoutes": 0,
+        "sourceErrors": [],
+        "routes": []
+      },
+      "status": "UNAVAILABLE",
+      "failureReasons": [
+        "Dated service calendar proof unavailable or inactive",
+        "Production route engine returned no journey"
+      ],
+      "duration": null,
+      "transferCount": null
+    },
+    {
+      "mode": "railway",
+      "provider": "odpt.Operator:Tobu",
+      "routeId": "odpt.Railway:Tobu.Isesaki",
+      "tripId": "odpt.TrainTimetable:Tobu.Isesaki.323E.SaturdayHoliday",
+      "origin": "太田",
+      "destination": "細谷",
+      "departure": "09:14",
+      "arrival": "09:17",
+      "serviceDate": "2026-10-05",
+      "sourceTimestamp": "2026-07-03T14:00:00+09:00",
+      "retrievedAt": "2026-10-05T05:39:35.158Z",
+      "source": "ODPT",
+      "calendarValidated": null,
+      "originId": "odpt.Station:Tobu.Isesaki.Ota",
+      "destinationId": "odpt.Station:Tobu.Isesaki.Hosoya",
+      "id": "J002",
+      "classification": "STATIC_SCHEDULE",
+      "engine": {
+        "status": "no_routes",
+        "returnedRoutes": 0,
+        "sourceErrors": [],
+        "routes": []
+      },
+      "status": "UNAVAILABLE",
+      "failureReasons": [
+        "Dated service calendar proof unavailable or inactive",
+        "Production route engine returned no journey"
+      ],
+      "duration": null,
+      "transferCount": null
+    },
+    {
+      "mode": "railway",
+      "provider": "odpt.Operator:Tobu",
+      "routeId": "odpt.Railway:Tobu.Kinugawa",
+      "tripId": "odpt.TrainTimetable:Tobu.Kinugawa.1114.Weekday",
+      "origin": "新藤原",
+      "destination": "鬼怒川公園",
+      "departure": "08:29",
+      "arrival": "08:33",
+      "serviceDate": "2026-10-05",
+      "sourceTimestamp": "2026-07-03T14:00:00+09:00",
+      "retrievedAt": "2026-10-05T05:39:35.353Z",
+      "source": "ODPT",
+      "calendarValidated": null,
+      "originId": "odpt.Station:Tobu.Kinugawa.ShinFujiwara",
+      "destinationId": "odpt.Station:Tobu.Kinugawa.KinugawaKoen",
+      "id": "J003",
+      "classification": "STATIC_SCHEDULE",
+      "engine": {
+        "status": "no_routes",
+        "returnedRoutes": 0,
+        "sourceErrors": [],
+        "routes": []
+      },
+      "status": "UNAVAILABLE",
+      "failureReasons": [
+        "Dated service calendar proof unavailable or inactive",
+        "Production route engine returned no journey"
+      ],
+      "duration": null,
+      "transferCount": null
+    },
+    {
+      "mode": "railway",
+      "provider": "odpt.Operator:Tobu",
+      "routeId": "odpt.Railway:Tobu.Kinugawa",
+      "tripId": "odpt.TrainTimetable:Tobu.Kinugawa.302N.Weekday",
+      "origin": "鬼怒川温泉",
+      "destination": "東武ワールドスクウェア",
+      "departure": "05:29",
+      "arrival": "05:31",
+      "serviceDate": "2026-10-05",
+      "sourceTimestamp": "2026-07-03T14:00:00+09:00",
+      "retrievedAt": "2026-10-05T05:39:35.353Z",
+      "source": "ODPT",
+      "calendarValidated": null,
+      "originId": "odpt.Station:Tobu.Kinugawa.KinugawaOnsen",
+      "destinationId": "odpt.Station:Tobu.Kinugawa.TobuWorldSquare",
+      "id": "J004",
+      "classification": "STATIC_SCHEDULE",
+      "engine": {
+        "status": "partial",
+        "returnedRoutes": 30,
+        "sourceErrors": [],
+        "routes": [
+          {
+            "id": "odpt.TrainTimetable:Tobu.Kinugawa.302N.Weekday:odpt.Station:Tobu.Kinugawa.KinugawaOnsen:odpt.Station:Tobu.Kinugawa.TobuWorldSquare",
+            "departure": {
+              "id": "odpt.Station:Tobu.Kinugawa.KinugawaOnsen",
+              "name": "鬼怒川温泉",
+              "latitude": 36.82252,
+              "longitude": 139.71668
+            },
+            "arrival": {
+              "id": "odpt.Station:Tobu.Kinugawa.TobuWorldSquare",
+              "name": "東武ワールドスクウェア",
+              "latitude": 36.80833,
+              "longitude": 139.70889
+            },
+            "duration": 2,
+            "transfers": 0,
+            "walkingDuration": null,
+            "estimatedCost": null,
+            "reliability": {
+              "status": "unknown",
+              "reasons": [
+                "calendar:Weekday"
+              ]
+            },
+            "accessibility": {
+              "status": "unavailable",
+              "wheelchairAccessible": null,
+              "strollerAccessible": null,
+              "stairs": null,
+              "elevators": null,
+              "escalators": null,
+              "accessibleEntrance": null,
+              "platformAccessible": null,
+              "pathways": null,
+              "details": [],
+              "source": null,
+              "updatedAt": null
+            },
+            "segments": [
+              {
+                "id": "odpt.TrainTimetable:Tobu.Kinugawa.302N.Weekday:odpt.Station:Tobu.Kinugawa.KinugawaOnsen:odpt.Station:Tobu.Kinugawa.TobuWorldSquare",
+                "mode": "railway",
+                "operator": "Tobu",
+                "lineId": "odpt.Railway:Tobu.Kinugawa",
+                "routeName": "Kinugawa Line",
+                "from": {
+                  "id": "odpt.Station:Tobu.Kinugawa.KinugawaOnsen",
+                  "name": "鬼怒川温泉",
+                  "latitude": 36.82252,
+                  "longitude": 139.71668
+                },
+                "to": {
+                  "id": "odpt.Station:Tobu.Kinugawa.TobuWorldSquare",
+                  "name": "東武ワールドスクウェア",
+                  "latitude": 36.80833,
+                  "longitude": 139.70889
+                },
+                "departureTime": "05:29",
+                "arrivalTime": "05:31",
+                "duration": 2,
+                "realtimeStatus": {
+                  "status": "unknown",
+                  "delayMinutes": null,
+                  "updatedAt": "2026-10-05T14:39:01+09:00"
+                },
+                "platform": null,
+                "accessibility": {
+                  "status": "unavailable",
+                  "wheelchairAccessible": null,
+                  "strollerAccessible": null,
+                  "stairs": null,
+                  "elevators": null,
+                  "escalators": null,
+                  "accessibleEntrance": null,
+                  "platformAccessible": null,
+                  "pathways": null,
+                  "details": [],
+                  "source": null,
+                  "updatedAt": null
+                },
+                "demandTransport": null,
+                "geometry": null,
+                "source": "ODPT",
+                "serviceDate": "2026-10-05",
+                "calendarValidated": null,
+                "intermediateStops": [
+                  {
+                    "id": "odpt.Station:Tobu.Kinugawa.KinugawaOnsen",
+                    "name": "odpt.Station:Tobu.Kinugawa.KinugawaOnsen",
+                    "latitude": null,
+                    "longitude": null
+                  },
+                  {
+                    "id": "odpt.Station:Tobu.Kinugawa.TobuWorldSquare",
+                    "name": "odpt.Station:Tobu.Kinugawa.TobuWorldSquare",
+                    "latitude": null,
+                    "longitude": null
+                  }
+                ],
+                "timeBasis": "schedule",
+                "provenance": null,
+                "freshness": "static"
+              }
+            ],
+            "integrity": "incomplete"
+          }
+        ]
+      },
+      "status": "INCOMPLETE",
+      "failureReasons": [
+        "Dated service calendar proof unavailable or inactive",
+        "Production route integrity is incomplete",
+        "Source IDs/timestamps/archive provenance are not preserved"
+      ],
+      "duration": 2,
+      "transferCount": 0
+    },
+    {
+      "mode": "railway",
+      "provider": "odpt.Operator:Tobu",
+      "routeId": "odpt.Railway:Tobu.Koizumi",
+      "tripId": "odpt.TrainTimetable:Tobu.Koizumi.708E.Weekday",
+      "origin": "西小泉",
+      "destination": "小泉町",
+      "departure": "06:21",
+      "arrival": "06:23",
+      "serviceDate": "2026-10-05",
+      "sourceTimestamp": "2026-07-03T14:00:00+09:00",
+      "retrievedAt": "2026-10-05T05:39:35.545Z",
+      "source": "ODPT",
+      "calendarValidated": null,
+      "originId": "odpt.Station:Tobu.Koizumi.NishiKoizumi",
+      "destinationId": "odpt.Station:Tobu.Koizumi.Koizumimachi",
+      "id": "J005",
+      "classification": "STATIC_SCHEDULE",
+      "engine": {
+        "status": "partial",
+        "returnedRoutes": 30,
+        "sourceErrors": [],
+        "routes": [
+          {
+            "id": "odpt.TrainTimetable:Tobu.Koizumi.708E.Weekday:odpt.Station:Tobu.Koizumi.NishiKoizumi:odpt.Station:Tobu.Koizumi.Koizumimachi",
+            "departure": {
+              "id": "odpt.Station:Tobu.Koizumi.NishiKoizumi",
+              "name": "西小泉",
+              "latitude": 36.25866,
+              "longitude": 139.40851
+            },
+            "arrival": {
+              "id": "odpt.Station:Tobu.Koizumi.Koizumimachi",
+              "name": "小泉町",
+              "latitude": 36.26153,
+              "longitude": 139.42025
+            },
+            "duration": 2,
+            "transfers": 0,
+            "walkingDuration": null,
+            "estimatedCost": null,
+            "reliability": {
+              "status": "unknown",
+              "reasons": [
+                "calendar:Weekday"
+              ]
+            },
+            "accessibility": {
+              "status": "unavailable",
+              "wheelchairAccessible": null,
+              "strollerAccessible": null,
+              "stairs": null,
+              "elevators": null,
+              "escalators": null,
+              "accessibleEntrance": null,
+              "platformAccessible": null,
+              "pathways": null,
+              "details": [],
+              "source": null,
+              "updatedAt": null
+            },
+            "segments": [
+              {
+                "id": "odpt.TrainTimetable:Tobu.Koizumi.708E.Weekday:odpt.Station:Tobu.Koizumi.NishiKoizumi:odpt.Station:Tobu.Koizumi.Koizumimachi",
+                "mode": "railway",
+                "operator": "Tobu",
+                "lineId": "odpt.Railway:Tobu.Koizumi",
+                "routeName": "Koizumi Line",
+                "from": {
+                  "id": "odpt.Station:Tobu.Koizumi.NishiKoizumi",
+                  "name": "西小泉",
+                  "latitude": 36.25866,
+                  "longitude": 139.40851
+                },
+                "to": {
+                  "id": "odpt.Station:Tobu.Koizumi.Koizumimachi",
+                  "name": "小泉町",
+                  "latitude": 36.26153,
+                  "longitude": 139.42025
+                },
+                "departureTime": "06:21",
+                "arrivalTime": "06:23",
+                "duration": 2,
+                "realtimeStatus": {
+                  "status": "unknown",
+                  "delayMinutes": null,
+                  "updatedAt": "2026-10-05T14:39:01+09:00"
+                },
+                "platform": null,
+                "accessibility": {
+                  "status": "unavailable",
+                  "wheelchairAccessible": null,
+                  "strollerAccessible": null,
+                  "stairs": null,
+                  "elevators": null,
+                  "escalators": null,
+                  "accessibleEntrance": null,
+                  "platformAccessible": null,
+                  "pathways": null,
+                  "details": [],
+                  "source": null,
+                  "updatedAt": null
+                },
+                "demandTransport": null,
+                "geometry": null,
+                "source": "ODPT",
+                "serviceDate": "2026-10-05",
+                "calendarValidated": null,
+                "intermediateStops": [
+                  {
+                    "id": "odpt.Station:Tobu.Koizumi.NishiKoizumi",
+                    "name": "odpt.Station:Tobu.Koizumi.NishiKoizumi",
+                    "latitude": null,
+                    "longitude": null
+                  },
+                  {
+                    "id": "odpt.Station:Tobu.Koizumi.Koizumimachi",
+                    "name": "odpt.Station:Tobu.Koizumi.Koizumimachi",
+                    "latitude": null,
+                    "longitude": null
+                  }
+                ],
+                "timeBasis": "schedule",
+                "provenance": null,
+                "freshness": "static"
+              }
+            ],
+            "integrity": "incomplete"
+          }
+        ]
+      },
+      "status": "INCOMPLETE",
+      "failureReasons": [
+        "Dated service calendar proof unavailable or inactive",
+        "Production route integrity is incomplete",
+        "Source IDs/timestamps/archive provenance are not preserved"
+      ],
+      "duration": 2,
+      "transferCount": 0
+    },
+    {
+      "mode": "railway",
+      "provider": "odpt.Operator:Tobu",
+      "routeId": "odpt.Railway:Tobu.Koizumi",
+      "tripId": "odpt.TrainTimetable:Tobu.Koizumi.701E.Weekday",
+      "origin": "館林",
+      "destination": "成島",
+      "departure": "05:03",
+      "arrival": "05:05",
+      "serviceDate": "2026-10-05",
+      "sourceTimestamp": "2026-07-03T14:00:00+09:00",
+      "retrievedAt": "2026-10-05T05:39:35.545Z",
+      "source": "ODPT",
+      "calendarValidated": null,
+      "originId": "odpt.Station:Tobu.Koizumi.Tatebayashi",
+      "destinationId": "odpt.Station:Tobu.Koizumi.Narushima",
+      "id": "J006",
+      "classification": "STATIC_SCHEDULE",
+      "engine": {
+        "status": "no_routes",
+        "returnedRoutes": 0,
+        "sourceErrors": [],
+        "routes": []
+      },
+      "status": "UNAVAILABLE",
+      "failureReasons": [
+        "Dated service calendar proof unavailable or inactive",
+        "Production route engine returned no journey"
+      ],
+      "duration": null,
+      "transferCount": null
+    },
+    {
+      "mode": "railway",
+      "provider": "odpt.Operator:Tobu",
+      "routeId": "odpt.Railway:Tobu.Kiryu",
+      "tripId": "odpt.TrainTimetable:Tobu.Kiryu.814E.Weekday",
+      "origin": "赤城",
+      "destination": "相老",
+      "departure": "08:19",
+      "arrival": "08:22",
+      "serviceDate": "2026-10-05",
+      "sourceTimestamp": "2026-07-03T14:00:00+09:00",
+      "retrievedAt": "2026-10-05T05:39:35.730Z",
+      "source": "ODPT",
+      "calendarValidated": null,
+      "originId": "odpt.Station:Tobu.Kiryu.Akagi",
+      "destinationId": "odpt.Station:Tobu.Kiryu.Aioi",
+      "id": "J007",
+      "classification": "STATIC_SCHEDULE",
+      "engine": {
+        "status": "no_routes",
+        "returnedRoutes": 0,
+        "sourceErrors": [],
+        "routes": []
+      },
+      "status": "UNAVAILABLE",
+      "failureReasons": [
+        "Dated service calendar proof unavailable or inactive",
+        "Production route engine returned no journey"
+      ],
+      "duration": null,
+      "transferCount": null
+    },
+    {
+      "mode": "railway",
+      "provider": "odpt.Operator:Tobu",
+      "routeId": "odpt.Railway:Tobu.Kiryu",
+      "tripId": "odpt.TrainTimetable:Tobu.Kiryu.846E.Weekday",
+      "origin": "赤城",
+      "destination": "相老",
+      "departure": "21:29",
+      "arrival": "21:33",
+      "serviceDate": "2026-10-05",
+      "sourceTimestamp": "2026-07-03T14:00:00+09:00",
+      "retrievedAt": "2026-10-05T05:39:35.730Z",
+      "source": "ODPT",
+      "calendarValidated": null,
+      "originId": "odpt.Station:Tobu.Kiryu.Akagi",
+      "destinationId": "odpt.Station:Tobu.Kiryu.Aioi",
+      "id": "J008",
+      "classification": "STATIC_SCHEDULE",
+      "engine": {
+        "status": "no_routes",
+        "returnedRoutes": 0,
+        "sourceErrors": [],
+        "routes": []
+      },
+      "status": "UNAVAILABLE",
+      "failureReasons": [
+        "Dated service calendar proof unavailable or inactive",
+        "Production route engine returned no journey"
+      ],
+      "duration": null,
+      "transferCount": null
+    },
+    {
+      "mode": "bus",
+      "provider": "odpt.Operator:KokusaiKogyoBus",
+      "routeId": "odpt.BusroutePattern:KokusaiKogyoBus.Kawa25.52325000.1",
+      "tripId": "odpt.BusTimetable:KokusaiKogyoBus.Kawa25.52325000.1.63710051.Weekday",
+      "origin": "川口駅東口",
+      "destination": "安行出羽",
+      "departure": "18:45",
+      "arrival": "19:22",
+      "serviceDate": "2026-10-05",
+      "sourceTimestamp": "2026-07-28T16:06:08+09:00",
+      "retrievedAt": "2026-10-05T05:39:37.011Z",
+      "source": "ODPT",
+      "calendarValidated": null,
+      "originId": "odpt.BusstopPole:KokusaiKogyoBus.KawaguchiEkiHigashiguchi.901.12",
+      "destinationId": "odpt.BusstopPole:KokusaiKogyoBus.Angyoudewa.1102.99",
+      "id": "J009",
+      "classification": "STATIC_SCHEDULE",
+      "engine": {
+        "status": "partial",
+        "returnedRoutes": 30,
+        "sourceErrors": [],
+        "routes": []
+      },
+      "status": "UNAVAILABLE",
+      "failureReasons": [
+        "Dated service calendar proof unavailable or inactive",
+        "Exact source trip/endpoints/times not resolved by production route engine"
+      ],
+      "duration": null,
+      "transferCount": null
+    },
+    {
+      "mode": "bus",
+      "provider": "odpt.Operator:KokusaiKogyoBus",
+      "routeId": "odpt.BusroutePattern:KokusaiKogyoBus.Kawa25.52325000.1",
+      "tripId": "odpt.BusTimetable:KokusaiKogyoBus.Kawa25.52325000.1.63660051.Weekday",
+      "origin": "川口駅東口",
+      "destination": "安行出羽",
+      "departure": "17:03",
+      "arrival": "17:46",
+      "serviceDate": "2026-10-05",
+      "sourceTimestamp": "2026-07-28T16:06:08+09:00",
+      "retrievedAt": "2026-10-05T05:39:37.011Z",
+      "source": "ODPT",
+      "calendarValidated": null,
+      "originId": "odpt.BusstopPole:KokusaiKogyoBus.KawaguchiEkiHigashiguchi.901.12",
+      "destinationId": "odpt.BusstopPole:KokusaiKogyoBus.Angyoudewa.1102.99",
+      "id": "J010",
+      "classification": "STATIC_SCHEDULE",
+      "engine": {
+        "status": "partial",
+        "returnedRoutes": 30,
+        "sourceErrors": [],
+        "routes": []
+      },
+      "status": "UNAVAILABLE",
+      "failureReasons": [
+        "Dated service calendar proof unavailable or inactive",
+        "Exact source trip/endpoints/times not resolved by production route engine"
+      ],
+      "duration": null,
+      "transferCount": null
+    },
+    {
+      "mode": "bus",
+      "provider": "odpt.Operator:KokusaiKogyoBus",
+      "routeId": "odpt.BusroutePattern:KokusaiKogyoBus.Aka02.20902000.1",
+      "tripId": "odpt.BusTimetable:KokusaiKogyoBus.Aka02.20902000.1.14390048.Saturday",
+      "origin": "赤羽駅西口",
+      "destination": "成増駅北口",
+      "departure": "12:36",
+      "arrival": "13:16",
+      "serviceDate": "2026-10-05",
+      "sourceTimestamp": "2026-07-28T16:06:08+09:00",
+      "retrievedAt": "2026-10-05T05:39:37.652Z",
+      "source": "ODPT",
+      "calendarValidated": null,
+      "originId": "odpt.BusstopPole:KokusaiKogyoBus.AkahaneEkiNishiguchi.501.7",
+      "destinationId": "odpt.BusstopPole:KokusaiKogyoBus.NarimasuEkiKitaguchi.328.99",
+      "id": "J011",
+      "classification": "STATIC_SCHEDULE",
+      "engine": {
+        "status": "partial",
+        "returnedRoutes": 30,
+        "sourceErrors": [],
+        "routes": []
+      },
+      "status": "UNAVAILABLE",
+      "failureReasons": [
+        "Dated service calendar proof unavailable or inactive",
+        "Exact source trip/endpoints/times not resolved by production route engine"
+      ],
+      "duration": null,
+      "transferCount": null
+    },
+    {
+      "mode": "bus",
+      "provider": "odpt.Operator:KokusaiKogyoBus",
+      "routeId": "odpt.BusroutePattern:KokusaiKogyoBus.Aka02.20902000.1",
+      "tripId": "odpt.BusTimetable:KokusaiKogyoBus.Aka02.20902000.1.14400048.Saturday",
+      "origin": "赤羽駅西口",
+      "destination": "成増駅北口",
+      "departure": "12:47",
+      "arrival": "13:27",
+      "serviceDate": "2026-10-05",
+      "sourceTimestamp": "2026-07-28T16:06:08+09:00",
+      "retrievedAt": "2026-10-05T05:39:37.652Z",
+      "source": "ODPT",
+      "calendarValidated": null,
+      "originId": "odpt.BusstopPole:KokusaiKogyoBus.AkahaneEkiNishiguchi.501.7",
+      "destinationId": "odpt.BusstopPole:KokusaiKogyoBus.NarimasuEkiKitaguchi.328.99",
+      "id": "J012",
+      "classification": "STATIC_SCHEDULE",
+      "engine": {
+        "status": "partial",
+        "returnedRoutes": 30,
+        "sourceErrors": [],
+        "routes": []
+      },
+      "status": "UNAVAILABLE",
+      "failureReasons": [
+        "Dated service calendar proof unavailable or inactive",
+        "Exact source trip/endpoints/times not resolved by production route engine"
+      ],
+      "duration": null,
+      "transferCount": null
+    },
+    {
+      "mode": "bus",
+      "provider": "odpt.Operator:KokusaiKogyoBus",
+      "routeId": "odpt.BusroutePattern:KokusaiKogyoBus.Ura04-2.72504201.1",
+      "tripId": "odpt.BusTimetable:KokusaiKogyoBus.Ura04-2.72504201.1.14390053.Saturday",
+      "origin": "浦和駅東口",
+      "destination": "馬場折返場",
+      "departure": "14:24",
+      "arrival": "15:03",
+      "serviceDate": "2026-10-05",
+      "sourceTimestamp": "2026-07-28T16:06:08+09:00",
+      "retrievedAt": "2026-10-05T05:39:38.238Z",
+      "source": "ODPT",
+      "calendarValidated": null,
+      "originId": "odpt.BusstopPole:KokusaiKogyoBus.UrawaEkiHigashiguchi.1532.3",
+      "destinationId": "odpt.BusstopPole:KokusaiKogyoBus.BabaOriKaeJou.1553.99",
+      "id": "J013",
+      "classification": "STATIC_SCHEDULE",
+      "engine": {
+        "status": "partial",
+        "returnedRoutes": 30,
+        "sourceErrors": [],
+        "routes": []
+      },
+      "status": "UNAVAILABLE",
+      "failureReasons": [
+        "Dated service calendar proof unavailable or inactive",
+        "Exact source trip/endpoints/times not resolved by production route engine"
+      ],
+      "duration": null,
+      "transferCount": null
+    },
+    {
+      "mode": "bus",
+      "provider": "odpt.Operator:KokusaiKogyoBus",
+      "routeId": "odpt.BusroutePattern:KokusaiKogyoBus.Ura04-2.72504201.1",
+      "tripId": "odpt.BusTimetable:KokusaiKogyoBus.Ura04-2.72504201.1.14400053.Saturday",
+      "origin": "浦和駅東口",
+      "destination": "馬場折返場",
+      "departure": "15:03",
+      "arrival": "15:42",
+      "serviceDate": "2026-10-05",
+      "sourceTimestamp": "2026-07-28T16:06:08+09:00",
+      "retrievedAt": "2026-10-05T05:39:38.238Z",
+      "source": "ODPT",
+      "calendarValidated": null,
+      "originId": "odpt.BusstopPole:KokusaiKogyoBus.UrawaEkiHigashiguchi.1532.3",
+      "destinationId": "odpt.BusstopPole:KokusaiKogyoBus.BabaOriKaeJou.1553.99",
+      "id": "J014",
+      "classification": "STATIC_SCHEDULE",
+      "engine": {
+        "status": "partial",
+        "returnedRoutes": 30,
+        "sourceErrors": [],
+        "routes": []
+      },
+      "status": "UNAVAILABLE",
+      "failureReasons": [
+        "Dated service calendar proof unavailable or inactive",
+        "Exact source trip/endpoints/times not resolved by production route engine"
+      ],
+      "duration": null,
+      "transferCount": null
+    },
+    {
+      "mode": "ferry",
+      "provider": "オクシリアイランドフェリー株式会社",
+      "routeId": "[01]江差～奥尻島航路",
+      "tripId": "[033]カランセ奥尻：0924-1130奥尻1便20260924-1130江差",
+      "serviceId": "20260924-1130江差",
+      "originId": "[02]奥尻港フェリーターミナル",
+      "destinationId": "[01]江差港フェリーターミナル",
+      "origin": "奥尻港フェリーターミナル",
+      "destination": "江差港フェリーターミナル",
+      "departure": "07:00:00",
+      "arrival": "09:10:00",
+      "serviceDate": "2026-10-05",
+      "sourceTimestamp": "2025-12-31T06:50:57.000Z",
+      "retrievedAt": "2026-10-05T05:39:38.516Z",
+      "source": "ODPT GTFS",
+      "calendarValidated": true,
+      "id": "J015",
+      "classification": "STATIC_SCHEDULE",
+      "engine": {
+        "status": "results",
+        "returnedRoutes": 1,
+        "sourceErrors": [],
+        "routes": [
+          {
+            "id": "[033]カランセ奥尻：0924-1130奥尻1便20260924-1130江差-2026-10-05-0",
+            "departure": {
+              "id": "[02]奥尻港フェリーターミナル",
+              "name": "奥尻港フェリーターミナル",
+              "latitude": 42.174657,
+              "longitude": 139.517317
+            },
+            "arrival": {
+              "id": "[01]江差港フェリーターミナル",
+              "name": "江差港フェリーターミナル",
+              "latitude": 41.868352,
+              "longitude": 140.122654
+            },
+            "duration": 130,
+            "transfers": 0,
+            "walkingDuration": null,
+            "estimatedCost": null,
+            "reliability": {
+              "status": "scheduled",
+              "reasons": [
+                "service:20260924-1130江差"
+              ]
+            },
+            "accessibility": {
+              "status": "unavailable",
+              "wheelchairAccessible": null,
+              "strollerAccessible": null,
+              "stairs": null,
+              "elevators": null,
+              "escalators": null,
+              "accessibleEntrance": null,
+              "platformAccessible": null,
+              "pathways": null,
+              "details": [],
+              "source": null,
+              "updatedAt": null
+            },
+            "segments": [
+              {
+                "id": "[033]カランセ奥尻：0924-1130奥尻1便20260924-1130江差-2026-10-05-0",
+                "mode": "ferry",
+                "operator": "オクシリアイランドフェリー株式会社",
+                "lineId": null,
+                "routeName": "江差～奥尻島航路",
+                "from": {
+                  "id": "[02]奥尻港フェリーターミナル",
+                  "name": "奥尻港フェリーターミナル",
+                  "latitude": 42.174657,
+                  "longitude": 139.517317
+                },
+                "to": {
+                  "id": "[01]江差港フェリーターミナル",
+                  "name": "江差港フェリーターミナル",
+                  "latitude": 41.868352,
+                  "longitude": 140.122654
+                },
+                "departureTime": "07:00:00",
+                "arrivalTime": "09:10:00",
+                "duration": 130,
+                "realtimeStatus": {
+                  "status": "scheduled",
+                  "delayMinutes": null,
+                  "updatedAt": null
+                },
+                "platform": null,
+                "accessibility": {
+                  "status": "unavailable",
+                  "wheelchairAccessible": null,
+                  "strollerAccessible": null,
+                  "stairs": null,
+                  "elevators": null,
+                  "escalators": null,
+                  "accessibleEntrance": null,
+                  "platformAccessible": null,
+                  "pathways": null,
+                  "details": [],
+                  "source": null,
+                  "updatedAt": null
+                },
+                "demandTransport": null,
+                "geometry": null,
+                "source": "ODPT GTFS",
+                "serviceDate": "2026-10-05",
+                "calendarValidated": true,
+                "intermediateStops": [
+                  {
+                    "id": "[02]奥尻港フェリーターミナル",
+                    "name": "奥尻港フェリーターミナル",
+                    "latitude": null,
+                    "longitude": null
+                  },
+                  {
+                    "id": "[01]江差港フェリーターミナル",
+                    "name": "江差港フェリーターミナル",
+                    "latitude": null,
+                    "longitude": null
+                  }
+                ],
+                "timeBasis": "schedule",
+                "provenance": {
+                  "scheduleSource": "https://api.odpt.org/api/v4/files/odpt/OkushiriIslandFerry/Okushiri_Esashi_Ferry_Route.zip",
+                  "requestedFeedVersion": "20260101",
+                  "feedInfo": [
+                    {
+                      "feed_publisher_name": "オクシリアイランドフェリー株式会社",
+                      "feed_publisher_url": "https://heartlandferry.jp/",
+                      "feed_lang": "ja",
+                      "feed_start_date": "20260101",
+                      "feed_end_date": "20261231",
+                      "feed_version": "2.0",
+                      "feed_contact_email": "",
+                      "feed_contact_url": ""
+                    }
+                  ],
+                  "sha256": "972b90036ef6ccd166a472758a7fe2c5674abb8a3860b4f97eefc4d726ead88a",
+                  "sourceTimestamp": "2025-12-31T06:50:57.000Z",
+                  "retrievedAt": "2026-10-05T05:39:38.410Z",
+                  "classification": "STATIC_SCHEDULE",
+                  "trip": {
+                    "route_id": "[01]江差～奥尻島航路",
+                    "service_id": "20260924-1130江差",
+                    "trip_id": "[033]カランセ奥尻：0924-1130奥尻1便20260924-1130江差",
+                    "trip_headsign": "江差港フェリーターミナル",
+                    "trip_short_name": "奥尻発～江差行1便",
+                    "direction_id": "0",
+                    "block_id": "",
+                    "shape_id": "奥尻→江差",
+                    "wheelchair_accessible": "0",
+                    "bikes_allowed": "1",
+                    "payload_id": "[01]江差～奥尻島航路積載",
+                    "ships_id": "カランセ奥尻"
+                  },
+                  "calendar": {
+                    "service_id": "20260924-1130江差",
+                    "monday": "1",
+                    "tuesday": "1",
+                    "wednesday": "1",
+                    "thursday": "1",
+                    "friday": "1",
+                    "saturday": "1",
+                    "sunday": "1",
+                    "start_date": "20260924",
+                    "end_date": "20261130"
+                  },
+                  "calendarExceptions": [],
+                  "stops": [
+                    {
+                      "trip_id": "[033]カランセ奥尻：0924-1130奥尻1便20260924-1130江差",
+                      "arrival_time": "07:00:00",
+                      "departure_time": "07:00:00",
+                      "stop_id": "[02]奥尻港フェリーターミナル",
+                      "stop_sequence": "0",
+                      "stop_headsign": "",
+                      "pickup_type": "0",
+                      "drop_off_type": "1",
+                      "shape_dist_traveled": "",
+                      "timepoint": "1",
+                      "stop": {
+                        "stop_id": "[02]奥尻港フェリーターミナル",
+                        "stop_code": "",
+                        "stop_name": "奥尻港フェリーターミナル",
+                        "stop_desc": "",
+                        "stop_lat": "42.174657",
+                        "stop_lon": "139.517317",
+                        "zone_id": "[02]奥尻港フェリーターミナル",
+                        "stop_url": "http://www.heartlandferry.jp/landing/",
+                        "location_type": "0",
+                        "parent_station": "",
+                        "stop_timezone": "Asia/Tokyo",
+                        "wheelchair_boarding": "0",
+                        "level_id": "",
+                        "platform_code": ""
+                      }
+                    },
+                    {
+                      "trip_id": "[033]カランセ奥尻：0924-1130奥尻1便20260924-1130江差",
+                      "arrival_time": "09:10:00",
+                      "departure_time": "09:10:00",
+                      "stop_id": "[01]江差港フェリーターミナル",
+                      "stop_sequence": "1",
+                      "stop_headsign": "",
+                      "pickup_type": "1",
+                      "drop_off_type": "0",
+                      "shape_dist_traveled": "",
+                      "timepoint": "1",
+                      "stop": {
+                        "stop_id": "[01]江差港フェリーターミナル",
+                        "stop_code": "",
+                        "stop_name": "江差港フェリーターミナル",
+                        "stop_desc": "",
+                        "stop_lat": "41.868352",
+                        "stop_lon": "140.122654",
+                        "zone_id": "[01]江差港フェリーターミナル",
+                        "stop_url": "http://www.heartlandferry.jp/landing/",
+                        "location_type": "0",
+                        "parent_station": "",
+                        "stop_timezone": "Asia/Tokyo",
+                        "wheelchair_boarding": "0",
+                        "level_id": "",
+                        "platform_code": ""
+                      }
+                    }
+                  ]
+                },
+                "freshness": "static"
+              }
+            ],
+            "integrity": "verified"
+          }
+        ]
+      },
+      "status": "VERIFIED",
+      "failureReasons": [],
+      "duration": 130,
+      "transferCount": 0
+    },
+    {
+      "mode": "ferry",
+      "provider": "オクシリアイランドフェリー株式会社",
+      "routeId": "[01]江差～奥尻島航路",
+      "tripId": "[034]カランセ奥尻：0924-1130江差1便20260924-1130江差",
+      "serviceId": "20260924-1130江差",
+      "originId": "[01]江差港フェリーターミナル",
+      "destinationId": "[02]奥尻港フェリーターミナル",
+      "origin": "江差港フェリーターミナル",
+      "destination": "奥尻港フェリーターミナル",
+      "departure": "13:00:00",
+      "arrival": "15:10:00",
+      "serviceDate": "2026-10-05",
+      "sourceTimestamp": "2025-12-31T06:50:57.000Z",
+      "retrievedAt": "2026-10-05T05:39:38.516Z",
+      "source": "ODPT GTFS",
+      "calendarValidated": true,
+      "id": "J016",
+      "classification": "STATIC_SCHEDULE",
+      "engine": {
+        "status": "no_routes",
+        "returnedRoutes": 0,
+        "sourceErrors": [],
+        "routes": []
+      },
+      "status": "UNAVAILABLE",
+      "failureReasons": [
+        "Production route engine returned no journey"
+      ],
+      "duration": null,
+      "transferCount": null
+    },
+    {
+      "mode": "ferry",
+      "provider": "オクシリアイランドフェリー株式会社",
+      "routeId": "[01]江差～奥尻島航路",
+      "tripId": "[033]カランセ奥尻：0924-1130奥尻1便20260924-1130江差",
+      "serviceId": "20260924-1130江差",
+      "originId": "[02]奥尻港フェリーターミナル",
+      "destinationId": "[01]江差港フェリーターミナル",
+      "origin": "奥尻港フェリーターミナル",
+      "destination": "江差港フェリーターミナル",
+      "departure": "07:00:00",
+      "arrival": "09:10:00",
+      "serviceDate": "2026-10-06",
+      "sourceTimestamp": "2025-12-31T06:50:57.000Z",
+      "retrievedAt": "2026-10-05T05:39:38.516Z",
+      "source": "ODPT GTFS",
+      "calendarValidated": true,
+      "id": "J017",
+      "classification": "STATIC_SCHEDULE",
+      "engine": {
+        "status": "results",
+        "returnedRoutes": 1,
+        "sourceErrors": [],
+        "routes": [
+          {
+            "id": "[033]カランセ奥尻：0924-1130奥尻1便20260924-1130江差-2026-10-06-0",
+            "departure": {
+              "id": "[02]奥尻港フェリーターミナル",
+              "name": "奥尻港フェリーターミナル",
+              "latitude": 42.174657,
+              "longitude": 139.517317
+            },
+            "arrival": {
+              "id": "[01]江差港フェリーターミナル",
+              "name": "江差港フェリーターミナル",
+              "latitude": 41.868352,
+              "longitude": 140.122654
+            },
+            "duration": 130,
+            "transfers": 0,
+            "walkingDuration": null,
+            "estimatedCost": null,
+            "reliability": {
+              "status": "scheduled",
+              "reasons": [
+                "service:20260924-1130江差"
+              ]
+            },
+            "accessibility": {
+              "status": "unavailable",
+              "wheelchairAccessible": null,
+              "strollerAccessible": null,
+              "stairs": null,
+              "elevators": null,
+              "escalators": null,
+              "accessibleEntrance": null,
+              "platformAccessible": null,
+              "pathways": null,
+              "details": [],
+              "source": null,
+              "updatedAt": null
+            },
+            "segments": [
+              {
+                "id": "[033]カランセ奥尻：0924-1130奥尻1便20260924-1130江差-2026-10-06-0",
+                "mode": "ferry",
+                "operator": "オクシリアイランドフェリー株式会社",
+                "lineId": null,
+                "routeName": "江差～奥尻島航路",
+                "from": {
+                  "id": "[02]奥尻港フェリーターミナル",
+                  "name": "奥尻港フェリーターミナル",
+                  "latitude": 42.174657,
+                  "longitude": 139.517317
+                },
+                "to": {
+                  "id": "[01]江差港フェリーターミナル",
+                  "name": "江差港フェリーターミナル",
+                  "latitude": 41.868352,
+                  "longitude": 140.122654
+                },
+                "departureTime": "07:00:00",
+                "arrivalTime": "09:10:00",
+                "duration": 130,
+                "realtimeStatus": {
+                  "status": "scheduled",
+                  "delayMinutes": null,
+                  "updatedAt": null
+                },
+                "platform": null,
+                "accessibility": {
+                  "status": "unavailable",
+                  "wheelchairAccessible": null,
+                  "strollerAccessible": null,
+                  "stairs": null,
+                  "elevators": null,
+                  "escalators": null,
+                  "accessibleEntrance": null,
+                  "platformAccessible": null,
+                  "pathways": null,
+                  "details": [],
+                  "source": null,
+                  "updatedAt": null
+                },
+                "demandTransport": null,
+                "geometry": null,
+                "source": "ODPT GTFS",
+                "serviceDate": "2026-10-06",
+                "calendarValidated": true,
+                "intermediateStops": [
+                  {
+                    "id": "[02]奥尻港フェリーターミナル",
+                    "name": "奥尻港フェリーターミナル",
+                    "latitude": null,
+                    "longitude": null
+                  },
+                  {
+                    "id": "[01]江差港フェリーターミナル",
+                    "name": "江差港フェリーターミナル",
+                    "latitude": null,
+                    "longitude": null
+                  }
+                ],
+                "timeBasis": "schedule",
+                "provenance": {
+                  "scheduleSource": "https://api.odpt.org/api/v4/files/odpt/OkushiriIslandFerry/Okushiri_Esashi_Ferry_Route.zip",
+                  "requestedFeedVersion": "20260101",
+                  "feedInfo": [
+                    {
+                      "feed_publisher_name": "オクシリアイランドフェリー株式会社",
+                      "feed_publisher_url": "https://heartlandferry.jp/",
+                      "feed_lang": "ja",
+                      "feed_start_date": "20260101",
+                      "feed_end_date": "20261231",
+                      "feed_version": "2.0",
+                      "feed_contact_email": "",
+                      "feed_contact_url": ""
+                    }
+                  ],
+                  "sha256": "972b90036ef6ccd166a472758a7fe2c5674abb8a3860b4f97eefc4d726ead88a",
+                  "sourceTimestamp": "2025-12-31T06:50:57.000Z",
+                  "retrievedAt": "2026-10-05T05:39:38.410Z",
+                  "classification": "STATIC_SCHEDULE",
+                  "trip": {
+                    "route_id": "[01]江差～奥尻島航路",
+                    "service_id": "20260924-1130江差",
+                    "trip_id": "[033]カランセ奥尻：0924-1130奥尻1便20260924-1130江差",
+                    "trip_headsign": "江差港フェリーターミナル",
+                    "trip_short_name": "奥尻発～江差行1便",
+                    "direction_id": "0",
+                    "block_id": "",
+                    "shape_id": "奥尻→江差",
+                    "wheelchair_accessible": "0",
+                    "bikes_allowed": "1",
+                    "payload_id": "[01]江差～奥尻島航路積載",
+                    "ships_id": "カランセ奥尻"
+                  },
+                  "calendar": {
+                    "service_id": "20260924-1130江差",
+                    "monday": "1",
+                    "tuesday": "1",
+                    "wednesday": "1",
+                    "thursday": "1",
+                    "friday": "1",
+                    "saturday": "1",
+                    "sunday": "1",
+                    "start_date": "20260924",
+                    "end_date": "20261130"
+                  },
+                  "calendarExceptions": [],
+                  "stops": [
+                    {
+                      "trip_id": "[033]カランセ奥尻：0924-1130奥尻1便20260924-1130江差",
+                      "arrival_time": "07:00:00",
+                      "departure_time": "07:00:00",
+                      "stop_id": "[02]奥尻港フェリーターミナル",
+                      "stop_sequence": "0",
+                      "stop_headsign": "",
+                      "pickup_type": "0",
+                      "drop_off_type": "1",
+                      "shape_dist_traveled": "",
+                      "timepoint": "1",
+                      "stop": {
+                        "stop_id": "[02]奥尻港フェリーターミナル",
+                        "stop_code": "",
+                        "stop_name": "奥尻港フェリーターミナル",
+                        "stop_desc": "",
+                        "stop_lat": "42.174657",
+                        "stop_lon": "139.517317",
+                        "zone_id": "[02]奥尻港フェリーターミナル",
+                        "stop_url": "http://www.heartlandferry.jp/landing/",
+                        "location_type": "0",
+                        "parent_station": "",
+                        "stop_timezone": "Asia/Tokyo",
+                        "wheelchair_boarding": "0",
+                        "level_id": "",
+                        "platform_code": ""
+                      }
+                    },
+                    {
+                      "trip_id": "[033]カランセ奥尻：0924-1130奥尻1便20260924-1130江差",
+                      "arrival_time": "09:10:00",
+                      "departure_time": "09:10:00",
+                      "stop_id": "[01]江差港フェリーターミナル",
+                      "stop_sequence": "1",
+                      "stop_headsign": "",
+                      "pickup_type": "1",
+                      "drop_off_type": "0",
+                      "shape_dist_traveled": "",
+                      "timepoint": "1",
+                      "stop": {
+                        "stop_id": "[01]江差港フェリーターミナル",
+                        "stop_code": "",
+                        "stop_name": "江差港フェリーターミナル",
+                        "stop_desc": "",
+                        "stop_lat": "41.868352",
+                        "stop_lon": "140.122654",
+                        "zone_id": "[01]江差港フェリーターミナル",
+                        "stop_url": "http://www.heartlandferry.jp/landing/",
+                        "location_type": "0",
+                        "parent_station": "",
+                        "stop_timezone": "Asia/Tokyo",
+                        "wheelchair_boarding": "0",
+                        "level_id": "",
+                        "platform_code": ""
+                      }
+                    }
+                  ]
+                },
+                "freshness": "static"
+              }
+            ],
+            "integrity": "verified"
+          }
+        ]
+      },
+      "status": "VERIFIED",
+      "failureReasons": [],
+      "duration": 130,
+      "transferCount": 0
+    },
+    {
+      "mode": "ferry",
+      "provider": "オクシリアイランドフェリー株式会社",
+      "routeId": "[01]江差～奥尻島航路",
+      "tripId": "[034]カランセ奥尻：0924-1130江差1便20260924-1130江差",
+      "serviceId": "20260924-1130江差",
+      "originId": "[01]江差港フェリーターミナル",
+      "destinationId": "[02]奥尻港フェリーターミナル",
+      "origin": "江差港フェリーターミナル",
+      "destination": "奥尻港フェリーターミナル",
+      "departure": "13:00:00",
+      "arrival": "15:10:00",
+      "serviceDate": "2026-10-06",
+      "sourceTimestamp": "2025-12-31T06:50:57.000Z",
+      "retrievedAt": "2026-10-05T05:39:38.516Z",
+      "source": "ODPT GTFS",
+      "calendarValidated": true,
+      "id": "J018",
+      "classification": "STATIC_SCHEDULE",
+      "engine": {
+        "status": "no_routes",
+        "returnedRoutes": 0,
+        "sourceErrors": [],
+        "routes": []
+      },
+      "status": "UNAVAILABLE",
+      "failureReasons": [
+        "Production route engine returned no journey"
+      ],
+      "duration": null,
+      "transferCount": null
+    },
+    {
+      "mode": "ferry",
+      "provider": "オクシリアイランドフェリー株式会社",
+      "routeId": "[01]江差～奥尻島航路",
+      "tripId": "[033]カランセ奥尻：0924-1130奥尻1便20260924-1130江差",
+      "serviceId": "20260924-1130江差",
+      "originId": "[02]奥尻港フェリーターミナル",
+      "destinationId": "[01]江差港フェリーターミナル",
+      "origin": "奥尻港フェリーターミナル",
+      "destination": "江差港フェリーターミナル",
+      "departure": "07:00:00",
+      "arrival": "09:10:00",
+      "serviceDate": "2026-10-07",
+      "sourceTimestamp": "2025-12-31T06:50:57.000Z",
+      "retrievedAt": "2026-10-05T05:39:38.516Z",
+      "source": "ODPT GTFS",
+      "calendarValidated": true,
+      "id": "J019",
+      "classification": "STATIC_SCHEDULE",
+      "engine": {
+        "status": "results",
+        "returnedRoutes": 1,
+        "sourceErrors": [],
+        "routes": [
+          {
+            "id": "[033]カランセ奥尻：0924-1130奥尻1便20260924-1130江差-2026-10-07-0",
+            "departure": {
+              "id": "[02]奥尻港フェリーターミナル",
+              "name": "奥尻港フェリーターミナル",
+              "latitude": 42.174657,
+              "longitude": 139.517317
+            },
+            "arrival": {
+              "id": "[01]江差港フェリーターミナル",
+              "name": "江差港フェリーターミナル",
+              "latitude": 41.868352,
+              "longitude": 140.122654
+            },
+            "duration": 130,
+            "transfers": 0,
+            "walkingDuration": null,
+            "estimatedCost": null,
+            "reliability": {
+              "status": "scheduled",
+              "reasons": [
+                "service:20260924-1130江差"
+              ]
+            },
+            "accessibility": {
+              "status": "unavailable",
+              "wheelchairAccessible": null,
+              "strollerAccessible": null,
+              "stairs": null,
+              "elevators": null,
+              "escalators": null,
+              "accessibleEntrance": null,
+              "platformAccessible": null,
+              "pathways": null,
+              "details": [],
+              "source": null,
+              "updatedAt": null
+            },
+            "segments": [
+              {
+                "id": "[033]カランセ奥尻：0924-1130奥尻1便20260924-1130江差-2026-10-07-0",
+                "mode": "ferry",
+                "operator": "オクシリアイランドフェリー株式会社",
+                "lineId": null,
+                "routeName": "江差～奥尻島航路",
+                "from": {
+                  "id": "[02]奥尻港フェリーターミナル",
+                  "name": "奥尻港フェリーターミナル",
+                  "latitude": 42.174657,
+                  "longitude": 139.517317
+                },
+                "to": {
+                  "id": "[01]江差港フェリーターミナル",
+                  "name": "江差港フェリーターミナル",
+                  "latitude": 41.868352,
+                  "longitude": 140.122654
+                },
+                "departureTime": "07:00:00",
+                "arrivalTime": "09:10:00",
+                "duration": 130,
+                "realtimeStatus": {
+                  "status": "scheduled",
+                  "delayMinutes": null,
+                  "updatedAt": null
+                },
+                "platform": null,
+                "accessibility": {
+                  "status": "unavailable",
+                  "wheelchairAccessible": null,
+                  "strollerAccessible": null,
+                  "stairs": null,
+                  "elevators": null,
+                  "escalators": null,
+                  "accessibleEntrance": null,
+                  "platformAccessible": null,
+                  "pathways": null,
+                  "details": [],
+                  "source": null,
+                  "updatedAt": null
+                },
+                "demandTransport": null,
+                "geometry": null,
+                "source": "ODPT GTFS",
+                "serviceDate": "2026-10-07",
+                "calendarValidated": true,
+                "intermediateStops": [
+                  {
+                    "id": "[02]奥尻港フェリーターミナル",
+                    "name": "奥尻港フェリーターミナル",
+                    "latitude": null,
+                    "longitude": null
+                  },
+                  {
+                    "id": "[01]江差港フェリーターミナル",
+                    "name": "江差港フェリーターミナル",
+                    "latitude": null,
+                    "longitude": null
+                  }
+                ],
+                "timeBasis": "schedule",
+                "provenance": {
+                  "scheduleSource": "https://api.odpt.org/api/v4/files/odpt/OkushiriIslandFerry/Okushiri_Esashi_Ferry_Route.zip",
+                  "requestedFeedVersion": "20260101",
+                  "feedInfo": [
+                    {
+                      "feed_publisher_name": "オクシリアイランドフェリー株式会社",
+                      "feed_publisher_url": "https://heartlandferry.jp/",
+                      "feed_lang": "ja",
+                      "feed_start_date": "20260101",
+                      "feed_end_date": "20261231",
+                      "feed_version": "2.0",
+                      "feed_contact_email": "",
+                      "feed_contact_url": ""
+                    }
+                  ],
+                  "sha256": "972b90036ef6ccd166a472758a7fe2c5674abb8a3860b4f97eefc4d726ead88a",
+                  "sourceTimestamp": "2025-12-31T06:50:57.000Z",
+                  "retrievedAt": "2026-10-05T05:39:38.410Z",
+                  "classification": "STATIC_SCHEDULE",
+                  "trip": {
+                    "route_id": "[01]江差～奥尻島航路",
+                    "service_id": "20260924-1130江差",
+                    "trip_id": "[033]カランセ奥尻：0924-1130奥尻1便20260924-1130江差",
+                    "trip_headsign": "江差港フェリーターミナル",
+                    "trip_short_name": "奥尻発～江差行1便",
+                    "direction_id": "0",
+                    "block_id": "",
+                    "shape_id": "奥尻→江差",
+                    "wheelchair_accessible": "0",
+                    "bikes_allowed": "1",
+                    "payload_id": "[01]江差～奥尻島航路積載",
+                    "ships_id": "カランセ奥尻"
+                  },
+                  "calendar": {
+                    "service_id": "20260924-1130江差",
+                    "monday": "1",
+                    "tuesday": "1",
+                    "wednesday": "1",
+                    "thursday": "1",
+                    "friday": "1",
+                    "saturday": "1",
+                    "sunday": "1",
+                    "start_date": "20260924",
+                    "end_date": "20261130"
+                  },
+                  "calendarExceptions": [],
+                  "stops": [
+                    {
+                      "trip_id": "[033]カランセ奥尻：0924-1130奥尻1便20260924-1130江差",
+                      "arrival_time": "07:00:00",
+                      "departure_time": "07:00:00",
+                      "stop_id": "[02]奥尻港フェリーターミナル",
+                      "stop_sequence": "0",
+                      "stop_headsign": "",
+                      "pickup_type": "0",
+                      "drop_off_type": "1",
+                      "shape_dist_traveled": "",
+                      "timepoint": "1",
+                      "stop": {
+                        "stop_id": "[02]奥尻港フェリーターミナル",
+                        "stop_code": "",
+                        "stop_name": "奥尻港フェリーターミナル",
+                        "stop_desc": "",
+                        "stop_lat": "42.174657",
+                        "stop_lon": "139.517317",
+                        "zone_id": "[02]奥尻港フェリーターミナル",
+                        "stop_url": "http://www.heartlandferry.jp/landing/",
+                        "location_type": "0",
+                        "parent_station": "",
+                        "stop_timezone": "Asia/Tokyo",
+                        "wheelchair_boarding": "0",
+                        "level_id": "",
+                        "platform_code": ""
+                      }
+                    },
+                    {
+                      "trip_id": "[033]カランセ奥尻：0924-1130奥尻1便20260924-1130江差",
+                      "arrival_time": "09:10:00",
+                      "departure_time": "09:10:00",
+                      "stop_id": "[01]江差港フェリーターミナル",
+                      "stop_sequence": "1",
+                      "stop_headsign": "",
+                      "pickup_type": "1",
+                      "drop_off_type": "0",
+                      "shape_dist_traveled": "",
+                      "timepoint": "1",
+                      "stop": {
+                        "stop_id": "[01]江差港フェリーターミナル",
+                        "stop_code": "",
+                        "stop_name": "江差港フェリーターミナル",
+                        "stop_desc": "",
+                        "stop_lat": "41.868352",
+                        "stop_lon": "140.122654",
+                        "zone_id": "[01]江差港フェリーターミナル",
+                        "stop_url": "http://www.heartlandferry.jp/landing/",
+                        "location_type": "0",
+                        "parent_station": "",
+                        "stop_timezone": "Asia/Tokyo",
+                        "wheelchair_boarding": "0",
+                        "level_id": "",
+                        "platform_code": ""
+                      }
+                    }
+                  ]
+                },
+                "freshness": "static"
+              }
+            ],
+            "integrity": "verified"
+          }
+        ]
+      },
+      "status": "VERIFIED",
+      "failureReasons": [],
+      "duration": 130,
+      "transferCount": 0
+    },
+    {
+      "mode": "ferry",
+      "provider": "オクシリアイランドフェリー株式会社",
+      "routeId": "[01]江差～奥尻島航路",
+      "tripId": "[034]カランセ奥尻：0924-1130江差1便20260924-1130江差",
+      "serviceId": "20260924-1130江差",
+      "originId": "[01]江差港フェリーターミナル",
+      "destinationId": "[02]奥尻港フェリーターミナル",
+      "origin": "江差港フェリーターミナル",
+      "destination": "奥尻港フェリーターミナル",
+      "departure": "13:00:00",
+      "arrival": "15:10:00",
+      "serviceDate": "2026-10-07",
+      "sourceTimestamp": "2025-12-31T06:50:57.000Z",
+      "retrievedAt": "2026-10-05T05:39:38.516Z",
+      "source": "ODPT GTFS",
+      "calendarValidated": true,
+      "id": "J020",
+      "classification": "STATIC_SCHEDULE",
+      "engine": {
+        "status": "no_routes",
+        "returnedRoutes": 0,
+        "sourceErrors": [],
+        "routes": []
+      },
+      "status": "UNAVAILABLE",
+      "failureReasons": [
+        "Production route engine returned no journey"
+      ],
+      "duration": null,
+      "transferCount": null
+    },
+    {
+      "mode": "bike_share",
+      "provider": "docomo-tokyo",
+      "routeId": null,
+      "tripId": null,
+      "originId": "10188",
+      "destinationId": "1131",
+      "origin": "D6-05.新宿中央公園（水の広場）",
+      "destination": "T2-54.土支田農業公園",
+      "departure": null,
+      "arrival": null,
+      "serviceDate": "2026-10-05",
+      "sourceTimestamp": "2026-10-05T05:38:50.000Z",
+      "retrievedAt": "2026-10-05T05:39:38.721Z",
+      "source": "GBFS",
+      "calendarValidated": null,
+      "id": "J021",
+      "classification": "UNKNOWN",
+      "engine": {
+        "status": "partial",
+        "returnedRoutes": 2,
+        "sourceErrors": [],
+        "routes": []
+      },
+      "status": "UNAVAILABLE",
+      "failureReasons": [
+        "Dated service calendar proof unavailable or inactive",
+        "Departure/arrival information unavailable",
+        "Exact source trip/endpoints/times not resolved by production route engine"
+      ],
+      "duration": null,
+      "transferCount": null
+    },
+    {
+      "mode": "bike_share",
+      "provider": "docomo",
+      "routeId": null,
+      "tripId": null,
+      "originId": "5053",
+      "destinationId": "6061",
+      "origin": "M05.塩見縄手",
+      "destination": "M088.ファミリーマート岡山大供二丁目店",
+      "departure": null,
+      "arrival": null,
+      "serviceDate": "2026-10-05",
+      "sourceTimestamp": "2026-10-05T05:38:19.000Z",
+      "retrievedAt": "2026-10-05T05:39:38.992Z",
+      "source": "GBFS",
+      "calendarValidated": null,
+      "id": "J022",
+      "classification": "UNKNOWN",
+      "engine": {
+        "status": "partial",
+        "returnedRoutes": 1,
+        "sourceErrors": [],
+        "routes": []
+      },
+      "status": "UNAVAILABLE",
+      "failureReasons": [
+        "Dated service calendar proof unavailable or inactive",
+        "Departure/arrival information unavailable",
+        "Exact source trip/endpoints/times not resolved by production route engine"
+      ],
+      "duration": null,
+      "transferCount": null
+    },
+    {
+      "mode": "bike_share",
+      "provider": "hellocycling",
+      "routeId": null,
+      "tripId": null,
+      "originId": "26",
+      "destinationId": "17",
+      "origin": "【ベルシェア】ベルニクステクニカルセンター",
+      "destination": "新御徒町ステーション",
+      "departure": null,
+      "arrival": null,
+      "serviceDate": "2026-10-05",
+      "sourceTimestamp": "2026-10-05T05:35:54.000Z",
+      "retrievedAt": "2026-10-05T05:39:39.962Z",
+      "source": "GBFS",
+      "calendarValidated": null,
+      "id": "J023",
+      "classification": "UNKNOWN",
+      "engine": {
+        "status": "partial",
+        "returnedRoutes": 1,
+        "sourceErrors": [],
+        "routes": []
+      },
+      "status": "UNAVAILABLE",
+      "failureReasons": [
+        "Dated service calendar proof unavailable or inactive",
+        "Departure/arrival information unavailable",
+        "Exact source trip/endpoints/times not resolved by production route engine"
+      ],
+      "duration": null,
+      "transferCount": null
+    },
+    {
+      "mode": "flight",
+      "provider": "odpt.Operator:AFR",
+      "routeId": null,
+      "tripId": "odpt.FlightInformationDeparture:HND-TIAT.HND.AF293",
+      "originId": "odpt.Airport:HND",
+      "destinationId": "odpt.Airport:CDG",
+      "origin": "東京(羽田)",
+      "destination": "パリ(CDG)",
+      "departure": "00:19",
+      "serviceDate": "2026-10-05",
+      "sourceTimestamp": "2026-10-05T14:39:02+09:00",
+      "retrievedAt": "2026-10-05T05:39:34.209Z",
+      "source": "ODPT",
+      "calendarValidated": null,
+      "id": "J024",
+      "classification": "UNKNOWN",
+      "engine": {
+        "status": "no_routes",
+        "returnedRoutes": 0,
+        "sourceErrors": [],
+        "routes": []
+      },
+      "status": "UNAVAILABLE",
+      "failureReasons": [
+        "Dated service calendar proof unavailable or inactive",
+        "Departure/arrival information unavailable",
+        "Production route engine returned no journey"
+      ],
+      "duration": null,
+      "transferCount": null
+    },
+    {
+      "mode": "flight",
+      "provider": "odpt.Operator:DKH",
+      "routeId": null,
+      "tripId": "odpt.FlightInformationDeparture:HND-TIAT.HND.HO1386",
+      "originId": "odpt.Airport:HND",
+      "destinationId": "odpt.Airport:PVG",
+      "origin": "東京(羽田)",
+      "destination": "上海(浦東)",
+      "departure": "23:52",
+      "serviceDate": "2026-10-05",
+      "sourceTimestamp": "2026-10-05T14:39:02+09:00",
+      "retrievedAt": "2026-10-05T05:39:34.209Z",
+      "source": "ODPT",
+      "calendarValidated": null,
+      "id": "J025",
+      "classification": "UNKNOWN",
+      "engine": {
+        "status": "partial",
+        "returnedRoutes": 5,
+        "sourceErrors": [],
+        "routes": []
+      },
+      "status": "UNAVAILABLE",
+      "failureReasons": [
+        "Dated service calendar proof unavailable or inactive",
+        "Departure/arrival information unavailable",
+        "Exact source trip/endpoints/times not resolved by production route engine"
+      ],
+      "duration": null,
+      "transferCount": null
+    },
+    {
+      "mode": "flight",
+      "provider": "odpt.Operator:UAE",
+      "routeId": null,
+      "tripId": "odpt.FlightInformationDeparture:HND-TIAT.HND.EK313",
+      "originId": "odpt.Airport:HND",
+      "destinationId": "odpt.Airport:DXB",
+      "origin": "東京(羽田)",
+      "destination": "ドバイ",
+      "departure": "00:57",
+      "serviceDate": "2026-10-05",
+      "sourceTimestamp": "2026-10-05T14:39:02+09:00",
+      "retrievedAt": "2026-10-05T05:39:34.209Z",
+      "source": "ODPT",
+      "calendarValidated": null,
+      "id": "J026",
+      "classification": "UNKNOWN",
+      "engine": {
+        "status": "no_routes",
+        "returnedRoutes": 0,
+        "sourceErrors": [],
+        "routes": []
+      },
+      "status": "UNAVAILABLE",
+      "failureReasons": [
+        "Dated service calendar proof unavailable or inactive",
+        "Departure/arrival information unavailable",
+        "Production route engine returned no journey"
+      ],
+      "duration": null,
+      "transferCount": null
+    }
+  ]
+}
