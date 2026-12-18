@@ -9,7 +9,7 @@ function publishConnection(state: typeof connectionState) {
 }
 
 export const BACKEND_URL =
-  process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:5000";
+  process.env.NEXT_PUBLIC_BACKEND_URL || "http://localhost:5000";
 
 class SocketClient {
   socket: Socket | null = null;

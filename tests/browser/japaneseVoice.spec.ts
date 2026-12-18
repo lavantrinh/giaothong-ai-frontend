@@ -3,11 +3,13 @@ import { renderAssistantEvidence } from "../../lib/assistantEvidence.mjs"
 
 test("chat works without secure-context randomUUID and shows request errors", async ({ page }) => {
   let requests = 0
+  let requestUrl = ""
   await page.addInitScript(() => {
     Object.defineProperty(window.crypto, "randomUUID", { value: undefined, configurable: true })
   })
   await page.route("**/api/chat", async (route) => {
     requests++
+    requestUrl = route.request().url()
     if (requests === 1) {
       await route.fulfill({ json: { reply: "回答のテストです。", evidence: [] } })
     } else {
@@ -17,6 +19,9 @@ test("chat works without secure-context randomUUID and shows request errors", as
   await page.goto("/")
   await page.getByRole("button", { name: "新宿駅から東京駅までの行き方を教えてください" }).click()
   await expect(page.getByText("回答のテストです。", { exact: true })).toBeVisible()
+  if (process.env.NEXT_PUBLIC_BACKEND_URL) {
+    expect(new URL(requestUrl).origin).toBe(process.env.NEXT_PUBLIC_BACKEND_URL)
+  }
   await page.getByRole("textbox").last().fill("次の質問")
   await page.getByRole("textbox").last().press("Enter")
   await expect.poll(() => requests).toBe(2)

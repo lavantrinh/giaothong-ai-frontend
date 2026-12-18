@@ -62,6 +62,8 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 Set `NEXT_PUBLIC_SITE_URL` to the canonical HTTPS origin before deploying (for example, `https://your-domain.example`). MichiFlow uses it for canonical URLs, social metadata, `robots.txt`, and `sitemap.xml`. Vercel's production project URL is used automatically when available. Without a production origin, sitemap URLs are omitted instead of publishing localhost links.
 
+Set `NEXT_PUBLIC_BACKEND_URL` to the backend origin reachable from visitors' browsers, including its port when needed. This is separate from `NEXT_PUBLIC_SITE_URL`. Set both values before building the frontend; changes require a new build. When the origins differ, add the exact frontend origin, including its port, to the backend's `FRONTEND_ORIGINS`.
+
 ## Google Analytics
 
 Set `NEXT_PUBLIC_GA_MEASUREMENT_ID` to the GA4 web stream measurement ID (for example, `G-XXXXXXXXXX`) to enable visitor analytics. Leave it empty to disable Google Analytics. GA4 records acquisition sources/referrers automatically; use the Traffic acquisition report to see channels such as `google / organic`, and add UTM parameters to campaign links when needed.
